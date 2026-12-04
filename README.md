@@ -17,7 +17,7 @@ A menu-driven communication aid in Verilog for the Digilent Nexys A7-100T
 | Button       | Action |
 |--------------|--------|
 | BTNU / BTND  | Previous / next |
-| BTNC         | Select |
+| BTNC         | Select / confirm |
 | BTNL         | Back |
 | BTNR         | Emergency |
 | CPU RESET    | Reset |
@@ -27,7 +27,7 @@ A menu-driven communication aid in Verilog for the Digilent Nexys A7-100T
 From the project root:
 
 ```sh
-iverilog -g2005 -Wall -o tb_comm_fsm.vvp rtl/comm_fsm.v rtl/message_mem.v sim/tb_comm_fsm.v
+iverilog -g2001 -Wall -o tb_comm_fsm.vvp rtl/comm_fsm.v rtl/message_mem.v sim/tb_comm_fsm.v
 vvp tb_comm_fsm.vvp
 ```
 
@@ -56,9 +56,10 @@ or `top`.
 ## Hardware check list
 
 - After reset, `LED[15:0]` is all off and the display reads state `0`, ID `00`.
-- BTND in the main menu steps the category on `LED[4:3]`.
-- BTNC twice reaches `MSG_VIEW` (`LED[7]` on).
-- BTNR lights `LED[15]` from any state; the display reads state `3`, ID `30`.
+- BTND in the main menu steps the category on `LED[6:5]`; the ID reads `06`.
+- BTNC twice reaches the message view (`LED[8:7]` = `10`).
+- A third BTNC confirms the message (`LED[9]` on).
+- BTNR lights `LED[15]` from any state; the display reads state `3`, ID `18`.
 - BTNL leaves emergency and returns to the main menu.
 
 ## Safety note
