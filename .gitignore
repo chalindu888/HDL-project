@@ -1,0 +1,30 @@
+# Vivado project and build artifacts
+*.jou
+*.log
+*.str
+*.xpr
+*.srcs/
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.gen/
+*.ip_user_files/
+.Xil/
+xsim.dir/
+*.pb
+*.wdb
+
+# Simulation outputs
+*.vcd
+*.vvp
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

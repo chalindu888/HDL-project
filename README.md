@@ -1,0 +1,67 @@
+# FPGA Assistive Communication Device
+
+A menu-driven communication aid in Verilog for the Digilent Nexys A7-100T
+(`xc7a100tcsg324-1`). No vendor IP is used.
+
+## Folder guide
+
+| Path           | Contents |
+|----------------|----------|
+| `rtl/`         | Synthesizable Verilog (`top`, `debouncer`, `comm_fsm`, `message_mem`) |
+| `sim/`         | Self-checking testbench |
+| `constraints/` | Nexys A7-100T XDC template |
+| `docs/`        | [Architecture notes](docs/architecture.md) |
+
+## Controls
+
+| Button       | Action |
+|--------------|--------|
+| BTNU / BTND  | Previous / next |
+| BTNC         | Select |
+| BTNL         | Back |
+| BTNR         | Emergency |
+| CPU RESET    | Reset |
+
+## Local simulation (Icarus Verilog)
+
+From the project root:
+
+```sh
+iverilog -g2005 -Wall -o tb_comm_fsm.vvp rtl/comm_fsm.v rtl/message_mem.v sim/tb_comm_fsm.v
+vvp tb_comm_fsm.vvp
+```
+
+A good run ends with `TEST PASSED`. Waveforms are written to `tb_comm_fsm.vcd`
+(open with GTKWave).
+
+The testbench covers `comm_fsm` and `message_mem`. It does not cover `debouncer`
+or `top`.
+
+## Vivado lab build
+
+1. **Create Project** > RTL Project, part `xc7a100tcsg324-1`.
+2. **Add Design Sources:** all files in `rtl/`.
+3. **Add Simulation Sources:** `sim/tb_comm_fsm.v`.
+4. **Add Constraints:** `constraints/nexys_a7_100t.xdc`.
+5. In each "Add" dialog, **untick "Copy sources into project"**. Vivado project
+   folders are git-ignored, so edits to copied files would not be tracked.
+6. Set `top` as the design top and `tb_comm_fsm` as the simulation top.
+7. Run **Behavioral Simulation**, then `run all` in the Tcl console.
+8. **Run Synthesis** > **Run Implementation** > **Generate Bitstream**.
+9. Check the timing summary and DRC reports.
+10. **Open Hardware Manager** > Open Target > Auto Connect > **Program Device**.
+
+> Verify the pin assignments against the board schematic before programming.
+
+## Hardware check list
+
+- After reset, `LED[15:0]` is all off and the display reads state `0`, ID `00`.
+- BTND in the main menu steps the category on `LED[4:3]`.
+- BTNC twice reaches `MSG_VIEW` (`LED[7]` on).
+- BTNR lights `LED[15]` from any state; the display reads state `3`, ID `30`.
+- BTNL leaves emergency and returns to the main menu.
+
+## Safety note
+
+This is a course prototype. It is not a certified medical or emergency-alert
+device and must not be relied on to summon help.
