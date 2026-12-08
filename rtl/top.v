@@ -66,7 +66,13 @@ module top #(
 
     output wire        CA, CB, CC, CD, CE, CF, CG,
     output wire        DP,
-    output reg  [7:0]  AN
+    output reg  [7:0]  AN,
+
+    output wire [3:0]  VGA_R, VGA_G, VGA_B,
+    output wire        VGA_HS, VGA_VS,
+
+    output wire        AUD_PWM,       // mono audio jack, open drain
+    output wire        AUD_SD         // audio amplifier enable
 );
 
     //-------------------------------------------------------------------------
@@ -403,6 +409,45 @@ module top #(
         .is_emergency  (is_emergency),
         .msg_valid     (msg_valid)
     );
+
+    //-------------------------------------------------------------------------
+    // VGA monitor: standalone menu and message; a notice in host mode
+    //-------------------------------------------------------------------------
+    vga_text u_vga_text (
+        .clk            (CLK100MHZ),
+        .rst_n          (rst_n),
+        .state          (state),
+        .cat_id         (cat_id),
+        .msg_id         (msg_id),
+        .msg_confirmed  (msg_confirmed),
+        .msg_text       (msg_text),
+        .host_mode      (host_mode),
+        .host_emergency (emerg_latched),
+        .rgb            ({VGA_R, VGA_G, VGA_B}),
+        .hsync          (VGA_HS),
+        .vsync          (VGA_VS)
+    );
+
+    //-------------------------------------------------------------------------
+    // Spoken menu on the mono audio jack (board button mode)
+    //-------------------------------------------------------------------------
+    wire voice_pwm;
+
+    voice_player u_voice (
+        .clk        (CLK100MHZ),
+        .rst_n      (rst_n),
+        .state      (state),
+        .cat_id     (cat_id),
+        .msg_id     (msg_id),
+        .btn_select (btn_clean[2]),
+        .btn_sos    (btn_clean[4]),
+        .host_mode  (host_mode),
+        .pwm        (voice_pwm),
+        .playing    ()
+    );
+
+    assign AUD_PWM = voice_pwm ? 1'bz : 1'b0;
+    assign AUD_SD  = 1'b1;
 
     // LEGACY_SPEAK on the rising edge of msg_confirmed; LEGACY_STATE on change
     reg       confirmed_prev;

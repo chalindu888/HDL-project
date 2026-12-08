@@ -30,6 +30,7 @@ TESTS = [
     ("tb_scan_engine.v", ["switch_input.v", "scan_engine.v"]),
     ("tb_uart.v", ["uart_tx.v", "uart_rx.v"]),
     ("tb_top_host.v", None),  # None = all rtl/*.v
+    ("tb_voice.v", ["comm_fsm.v", "voice_player.v", "voice_table.v"]),
 ]
 
 PASS_RE = re.compile(r"^TEST PASSED \((\d+) checks\)", re.MULTILINE)
