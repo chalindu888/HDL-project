@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "notes": "v1 catalogue for the FPGA STANDALONE mode (comm_fsm + message_mem). IDs 0-23 MUST match rtl/message_mem.v. In IntelliComm 2.0 the open vocabulary lives in shared/vocabulary/; phrases.json maps legacy_id 0-23 to these messages. Owner: Agent 1.",
+  "categories": [
+    { "id": 0, "code": "BASC", "label": "Basic",     "icon": "chat",      "color": "#2563EB" },
+    { "id": 1, "code": "NEED", "label": "Needs",     "icon": "cup",       "color": "#059669" },
+    { "id": 2, "code": "HLTH", "label": "Health",    "icon": "heart",     "color": "#D97706" },
+    { "id": 3, "code": "EMRG", "label": "Emergency", "icon": "alert",     "color": "#DC2626" }
+  ],
+  "messages": [
+    { "id": 0,  "category_id": 0, "fpga_text": "YES",            "label": "Yes",              "speech": "Yes.",                         "icon": "check" },
+    { "id": 1,  "category_id": 0, "fpga_text": "NO",             "label": "No",               "speech": "No.",                          "icon": "x" },
+    { "id": 2,  "category_id": 0, "fpga_text": "THANK YOU",      "label": "Thank you",        "speech": "Thank you.",                   "icon": "smile" },
+    { "id": 3,  "category_id": 0, "fpga_text": "PLEASE",         "label": "Please",           "speech": "Please.",                      "icon": "hands" },
+    { "id": 4,  "category_id": 0, "fpga_text": "WAIT",           "label": "Wait",             "speech": "Please wait.",                 "icon": "hourglass" },
+    { "id": 5,  "category_id": 0, "fpga_text": "HELLO",          "label": "Hello",            "speech": "Hello.",                       "icon": "wave" },
+    { "id": 6,  "category_id": 1, "fpga_text": "WATER",          "label": "Water",            "speech": "I would like some water.",     "icon": "water" },
+    { "id": 7,  "category_id": 1, "fpga_text": "FOOD",           "label": "Food",             "speech": "I am hungry.",                 "icon": "food" },
+    { "id": 8,  "category_id": 1, "fpga_text": "TOILET",         "label": "Toilet",           "speech": "I need the toilet.",           "icon": "toilet" },
+    { "id": 9,  "category_id": 1, "fpga_text": "REST",           "label": "Rest",             "speech": "I want to rest.",              "icon": "bed" },
+    { "id": 10, "category_id": 1, "fpga_text": "TOO HOT",        "label": "Too hot",          "speech": "I am too hot.",                "icon": "sun" },
+    { "id": 11, "category_id": 1, "fpga_text": "TOO COLD",       "label": "Too cold",         "speech": "I am too cold.",               "icon": "snow" },
+    { "id": 12, "category_id": 2, "fpga_text": "MEDICINE",       "label": "Medicine",         "speech": "I need my medicine.",          "icon": "pill" },
+    { "id": 13, "category_id": 2, "fpga_text": "PAIN",           "label": "Pain",             "speech": "I am in pain.",                "icon": "pain" },
+    { "id": 14, "category_id": 2, "fpga_text": "SEVERE PAIN",    "label": "Severe pain",      "speech": "I am in severe pain.",         "icon": "pain-severe" },
+    { "id": 15, "category_id": 2, "fpga_text": "CALL DOCTOR",    "label": "Call doctor",      "speech": "Please call the doctor.",      "icon": "doctor" },
+    { "id": 16, "category_id": 2, "fpga_text": "I FEEL SICK",    "label": "I feel sick",      "speech": "I feel sick.",                 "icon": "sick" },
+    { "id": 17, "category_id": 2, "fpga_text": "I FEEL DIZZY",   "label": "I feel dizzy",     "speech": "I feel dizzy.",                "icon": "dizzy" },
+    { "id": 18, "category_id": 3, "fpga_text": "I NEED HELP",    "label": "I need help",      "speech": "I need help now!",             "icon": "alert" },
+    { "id": 19, "category_id": 3, "fpga_text": "HELP",           "label": "Help",             "speech": "Help!",                        "icon": "siren" },
+    { "id": 20, "category_id": 3, "fpga_text": "CALL FAMILY",    "label": "Call family",      "speech": "Please call my family.",       "icon": "phone" },
+    { "id": 21, "category_id": 3, "fpga_text": "CANNOT BREATHE", "label": "Cannot breathe",   "speech": "I cannot breathe!",            "icon": "lungs" },
+    { "id": 22, "category_id": 3, "fpga_text": "CHEST PAIN",     "label": "Chest pain",       "speech": "I have chest pain!",           "icon": "heart-pulse" },
+    { "id": 23, "category_id": 3, "fpga_text": "I HAVE FALLEN",  "label": "I have fallen",    "speech": "I have fallen.",               "icon": "fall" }
+  ]
+}

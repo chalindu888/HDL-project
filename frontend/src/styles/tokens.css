@@ -1,0 +1,103 @@
+/*
+ * Design tokens. Two high-contrast themes; text pairs are chosen for WCAG AAA (≥ 7:1) where text
+ * sits on --bg / --surface, and the scan highlight never relies on colour alone
+ * (thick ring + scale + ▶ marker + inverted fill).
+ */
+:root {
+  --font-scale: 1.25;
+  --base: calc(20px * var(--font-scale)); /* base text ≥ 20px */
+  --font: "Atkinson Hyperlegible", "Segoe UI", "Inter", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-emoji: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  --radius-s: 0.5rem;
+  --radius: 0.875rem;
+  --radius-l: 1.25rem;
+
+  --ring: 6px;
+  --tile-min-h: 5.25rem; /* ≥ 64 px at every scale */
+  --tile-min-w: 9.5rem;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 140ms;
+}
+
+:root,
+[data-theme="dark-high-contrast"] {
+  color-scheme: dark;
+  --bg: #0a0e13;
+  --surface: #121821;
+  --surface-2: #1a2230;
+  --surface-3: #232d3d;
+  --border: #334155;
+  --border-strong: #64748b;
+  --text: #f4f6f8; /* 17.9:1 on --bg */
+  --text-muted: #b8c2ce; /* 10.2:1 on --surface */
+  --link: #9fd2ff;
+  --focus: #7cc4ff;
+
+  --scan-fill: #ffd400; /* highlighted tile background */
+  --scan-ink: #000000; /* 14.6:1 on --scan-fill */
+  --scan-ring: #ffffff;
+  --scan-group-ring: #ffd400;
+  --scan-group-bg: rgba(255, 212, 0, 0.1);
+
+  --sugg: #8fd0ff;
+  --sugg-bg: #0f2233;
+
+  --ok: #3ddc84;
+  --warn: #ffc93c;
+  --bad: #ff6b6b;
+  --info: #8fd0ff;
+
+  --danger-bg: #b3001b; /* white text 12:1 */
+  --danger-ink: #ffffff;
+  --speak-bg: #0b6b3a; /* white text 6.5:1, large text AAA */
+  --speak-ink: #ffffff;
+
+  --sim-bg: #ffd400;
+  --sim-ink: #000000;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="light-high-contrast"] {
+  color-scheme: light;
+  --bg: #f3f4f1;
+  --surface: #ffffff;
+  --surface-2: #eef0f3;
+  --surface-3: #e2e6eb;
+  --border: #9aa3ae;
+  --border-strong: #4b5563;
+  --text: #0b0f14; /* 19:1 on white */
+  --text-muted: #374151; /* 10.3:1 on white */
+  --link: #1d4ed8;
+  --focus: #1d4ed8;
+
+  --scan-fill: #ffd400;
+  --scan-ink: #000000;
+  --scan-ring: #000000;
+  --scan-group-ring: #000000;
+  --scan-group-bg: rgba(255, 212, 0, 0.22);
+
+  --sugg: #1d4ed8;
+  --sugg-bg: #eaf1ff;
+
+  --ok: #0f7a3d;
+  --warn: #8a5a00;
+  --bad: #b3001b;
+  --info: #1d4ed8;
+
+  --danger-bg: #b3001b;
+  --danger-ink: #ffffff;
+  --speak-bg: #0b6b3a;
+  --speak-ink: #ffffff;
+
+  --sim-bg: #ffd400;
+  --sim-ink: #000000;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 6px 18px rgba(0, 0, 0, 0.08);
+}

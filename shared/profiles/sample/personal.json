@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "dataset": "personal",
+ "items": [
+  {
+   "id": "u.sam",
+   "text": "Sam",
+   "speech": "Sam",
+   "category": "wg.people",
+   "type": "name",
+   "icon": "",
+   "priority": 80,
+   "grammar": {},
+   "user_defined": true,
+   "hidden": false
+  },
+  {
+   "id": "u.grandma",
+   "text": "Grandma",
+   "speech": "Grandma",
+   "category": "wg.people",
+   "type": "noun",
+   "icon": "",
+   "priority": 80,
+   "grammar": {},
+   "user_defined": true,
+   "hidden": false
+  },
+  {
+   "id": "u.ms_perera",
+   "text": "Ms Perera",
+   "speech": "Ms Perera",
+   "category": "wg.people",
+   "type": "name",
+   "icon": "",
+   "priority": 80,
+   "grammar": {},
+   "user_defined": true,
+   "hidden": false
+  },
+  {
+   "id": "u.chess",
+   "text": "chess",
+   "speech": "chess",
+   "category": "wg.interests",
+   "type": "noun",
+   "icon": "",
+   "priority": 80,
+   "grammar": {},
+   "user_defined": true,
+   "hidden": false
+  },
+  {
+   "id": "u.guitar",
+   "text": "guitar",
+   "speech": "guitar",
+   "category": "wg.interests",
+   "type": "noun",
+   "icon": "",
+   "priority": 80,
+   "grammar": {},
+   "user_defined": true,
+   "hidden": false
+  },
+  {
+   "id": "u.radio",
+   "text": "the radio",
+   "speech": "the radio",
+   "category": "wg.things",
+   "type": "noun",
+   "icon": "",
+   "priority": 80,
+   "grammar": {},
+   "user_defined": true,
+   "hidden": false
+  }
+ ]
+}
