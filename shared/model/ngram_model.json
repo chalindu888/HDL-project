@@ -1,0 +1,5403 @@
+{
+ "format": "intellicomm-ngram-v1",
+ "synthetic_training_data": true,
+ "order": 3,
+ "vocab": [
+  "<s>",
+  "w.i",
+  "w.me",
+  "w.my",
+  "w.you",
+  "w.your",
+  "w.he",
+  "w.she",
+  "w.it",
+  "w.we",
+  "w.they",
+  "w.him",
+  "w.her",
+  "w.us",
+  "w.them",
+  "w.myself",
+  "w.someone",
+  "w.everyone",
+  "w.something",
+  "w.this",
+  "w.that",
+  "w.want",
+  "w.need",
+  "w.like",
+  "w.love",
+  "w.feel",
+  "w.am",
+  "w.is",
+  "w.are",
+  "w.was",
+  "w.have",
+  "w.go",
+  "w.come",
+  "w.get",
+  "w.give",
+  "w.help",
+  "w.talk",
+  "w.tell",
+  "w.ask",
+  "w.know",
+  "w.think",
+  "w.understand",
+  "w.learn",
+  "w.see",
+  "w.look",
+  "w.watch",
+  "w.listen",
+  "w.hear",
+  "w.read",
+  "w.play",
+  "w.eat",
+  "w.drink",
+  "w.sleep",
+  "w.rest",
+  "w.stop",
+  "w.start",
+  "w.wait",
+  "w.try",
+  "w.make",
+  "w.do",
+  "w.can",
+  "w.will",
+  "w.would",
+  "w.could",
+  "w.should",
+  "w.miss",
+  "w.call",
+  "w.sit",
+  "w.lie_down",
+  "w.move",
+  "w.take",
+  "w.put",
+  "w.open",
+  "w.close",
+  "w.turn",
+  "w.write",
+  "w.say",
+  "w.show",
+  "w.find",
+  "w.visit",
+  "w.meet",
+  "w.enjoy",
+  "w.hope",
+  "w.remember",
+  "w.forget",
+  "w.agree",
+  "w.disagree",
+  "w.change",
+  "w.use",
+  "w.work",
+  "w.study",
+  "w.sing",
+  "w.dance",
+  "w.walk",
+  "w.travel",
+  "w.share",
+  "w.laugh",
+  "w.cry",
+  "w.hurt",
+  "w.worry",
+  "w.explain",
+  "w.finish",
+  "w.keep",
+  "w.bring",
+  "w.lets",
+  "w.going",
+  "w.coming",
+  "w.doing",
+  "w.getting",
+  "w.finished",
+  "w.hurts",
+  "w.fallen",
+  "w.breathe",
+  "w.to",
+  "w.a",
+  "w.an",
+  "w.the",
+  "w.and",
+  "w.but",
+  "w.because",
+  "w.or",
+  "w.so",
+  "w.if",
+  "w.then",
+  "w.with",
+  "w.also",
+  "w.too",
+  "w.about",
+  "w.for",
+  "w.of",
+  "w.in",
+  "w.on",
+  "w.at",
+  "w.from",
+  "w.some",
+  "w.more",
+  "w.all",
+  "w.not",
+  "w.dont",
+  "w.cant",
+  "w.wont",
+  "w.no",
+  "w.never",
+  "w.cannot",
+  "w.up",
+  "w.down",
+  "w.yes",
+  "w.please",
+  "w.hello",
+  "w.goodbye",
+  "w.thank_you",
+  "w.what",
+  "w.where",
+  "w.when",
+  "w.who",
+  "w.why",
+  "w.how",
+  "w.which",
+  "w.can_you",
+  "w.do_you",
+  "w.are_you",
+  "w.is_it",
+  "w.will_you",
+  "w.how_much",
+  "w.what_time",
+  "w.happy",
+  "w.sad",
+  "w.worried",
+  "w.excited",
+  "w.frustrated",
+  "w.lonely",
+  "w.scared",
+  "w.angry",
+  "w.tired",
+  "w.calm",
+  "w.bored",
+  "w.proud",
+  "w.confused",
+  "w.nervous",
+  "w.comfortable",
+  "w.uncomfortable",
+  "w.okay",
+  "w.well",
+  "w.better",
+  "w.hungry",
+  "w.thirsty",
+  "w.good",
+  "w.bad",
+  "w.big",
+  "w.small",
+  "w.hot",
+  "w.cold",
+  "w.new",
+  "w.old",
+  "w.fast",
+  "w.slow",
+  "w.easy",
+  "w.hard",
+  "w.important",
+  "w.interesting",
+  "w.boring",
+  "w.funny",
+  "w.beautiful",
+  "w.nice",
+  "w.wrong",
+  "w.right",
+  "w.ready",
+  "w.busy",
+  "w.different",
+  "w.same",
+  "w.favourite",
+  "w.loud",
+  "w.quiet",
+  "w.very",
+  "w.really",
+  "w.again",
+  "w.here",
+  "w.there",
+  "w.much",
+  "w.still",
+  "w.just",
+  "w.maybe",
+  "w.always",
+  "w.sometimes",
+  "w.together",
+  "w.slowly",
+  "w.quickly",
+  "w.a_little",
+  "w.too_much",
+  "w.now",
+  "w.today",
+  "w.tomorrow",
+  "w.yesterday",
+  "w.later",
+  "w.soon",
+  "w.tonight",
+  "w.morning",
+  "w.afternoon",
+  "w.evening",
+  "w.this_week",
+  "w.next_week",
+  "w.before",
+  "w.after",
+  "w.mum",
+  "w.dad",
+  "w.family",
+  "w.friend",
+  "w.friends",
+  "w.teacher",
+  "w.doctor",
+  "w.nurse",
+  "w.carer",
+  "w.brother",
+  "w.sister",
+  "w.water",
+  "w.food",
+  "w.tea",
+  "w.coffee",
+  "w.juice",
+  "w.breakfast",
+  "w.lunch",
+  "w.dinner",
+  "w.snack",
+  "w.bathroom",
+  "w.toilet",
+  "w.bed",
+  "w.chair",
+  "w.blanket",
+  "w.pillow",
+  "w.phone",
+  "w.tablet",
+  "w.computer",
+  "w.tv",
+  "w.glasses",
+  "w.light",
+  "w.window",
+  "w.door",
+  "w.clothes",
+  "w.shower",
+  "w.medicine",
+  "w.time",
+  "w.break",
+  "w.question",
+  "w.idea",
+  "w.answer",
+  "w.day",
+  "w.position",
+  "w.book",
+  "w.game",
+  "w.home",
+  "w.school",
+  "w.outside",
+  "w.garden",
+  "w.park",
+  "w.hospital",
+  "w.shop",
+  "w.kitchen",
+  "w.bedroom",
+  "w.room",
+  "w.class",
+  "w.library",
+  "w.beach",
+  "w.music",
+  "w.songs",
+  "w.books",
+  "w.story",
+  "w.movie",
+  "w.tv_show",
+  "w.sports",
+  "w.football",
+  "w.cricket",
+  "w.basketball",
+  "w.swimming",
+  "w.games",
+  "w.video_games",
+  "w.technology",
+  "w.computers",
+  "w.robots",
+  "w.science",
+  "w.art",
+  "w.drawing",
+  "w.painting",
+  "w.cooking",
+  "w.photography",
+  "w.nature",
+  "w.animals",
+  "w.dog",
+  "w.cat",
+  "w.holiday",
+  "w.trip",
+  "w.outdoors",
+  "w.hiking",
+  "w.news",
+  "w.head",
+  "w.eyes",
+  "w.ears",
+  "w.mouth",
+  "w.teeth",
+  "w.throat",
+  "w.neck",
+  "w.shoulder",
+  "w.arm",
+  "w.hand",
+  "w.back",
+  "w.chest",
+  "w.stomach",
+  "w.leg",
+  "w.knee",
+  "w.foot",
+  "w.skin",
+  "w.pain",
+  "w.ache",
+  "w.sore",
+  "w.itchy",
+  "w.dizzy",
+  "w.sick",
+  "w.mild",
+  "w.moderate",
+  "w.severe",
+  "w.sharp",
+  "w.dull",
+  "w.numb",
+  "w.worse",
+  "w.appointment",
+  "w.privacy",
+  "w.temperature"
+ ],
+ "unigram": {
+  "<s>": 2606,
+  "w.a": 200,
+  "w.a_little": 44,
+  "w.about": 40,
+  "w.ache": 15,
+  "w.after": 6,
+  "w.afternoon": 14,
+  "w.again": 37,
+  "w.agree": 7,
+  "w.am": 203,
+  "w.an": 1,
+  "w.and": 18,
+  "w.angry": 11,
+  "w.animals": 14,
+  "w.answer": 23,
+  "w.appointment": 14,
+  "w.are": 84,
+  "w.are_you": 31,
+  "w.arm": 4,
+  "w.art": 1,
+  "w.ask": 19,
+  "w.at": 10,
+  "w.back": 14,
+  "w.bad": 7,
+  "w.basketball": 5,
+  "w.bathroom": 9,
+  "w.beach": 10,
+  "w.beautiful": 2,
+  "w.because": 72,
+  "w.bed": 2,
+  "w.before": 11,
+  "w.better": 45,
+  "w.big": 2,
+  "w.blanket": 7,
+  "w.book": 19,
+  "w.books": 3,
+  "w.bored": 15,
+  "w.boring": 13,
+  "w.break": 16,
+  "w.breakfast": 19,
+  "w.breathe": 19,
+  "w.bring": 16,
+  "w.brother": 8,
+  "w.busy": 6,
+  "w.but": 18,
+  "w.call": 80,
+  "w.calm": 13,
+  "w.can": 172,
+  "w.can_you": 123,
+  "w.cannot": 11,
+  "w.cant": 8,
+  "w.carer": 14,
+  "w.chair": 6,
+  "w.change": 13,
+  "w.chest": 3,
+  "w.class": 2,
+  "w.close": 23,
+  "w.clothes": 12,
+  "w.coffee": 2,
+  "w.cold": 29,
+  "w.come": 6,
+  "w.comfortable": 17,
+  "w.coming": 54,
+  "w.computer": 18,
+  "w.computers": 3,
+  "w.confused": 13,
+  "w.cooking": 3,
+  "w.cricket": 28,
+  "w.dad": 20,
+  "w.dance": 7,
+  "w.day": 37,
+  "w.different": 13,
+  "w.dinner": 32,
+  "w.disagree": 13,
+  "w.dizzy": 11,
+  "w.do": 18,
+  "w.do_you": 48,
+  "w.doctor": 49,
+  "w.doing": 25,
+  "w.dont": 62,
+  "w.door": 10,
+  "w.down": 1,
+  "w.drawing": 7,
+  "w.dull": 2,
+  "w.ears": 6,
+  "w.easy": 6,
+  "w.eat": 10,
+  "w.enjoy": 13,
+  "w.evening": 13,
+  "w.excited": 15,
+  "w.explain": 33,
+  "w.eyes": 5,
+  "w.fallen": 19,
+  "w.family": 53,
+  "w.fast": 4,
+  "w.favourite": 12,
+  "w.feel": 257,
+  "w.finished": 19,
+  "w.food": 11,
+  "w.foot": 6,
+  "w.football": 26,
+  "w.for": 64,
+  "w.friend": 12,
+  "w.friends": 28,
+  "w.frustrated": 13,
+  "w.funny": 11,
+  "w.game": 12,
+  "w.garden": 11,
+  "w.get": 6,
+  "w.getting": 8,
+  "w.give": 32,
+  "w.glasses": 11,
+  "w.go": 153,
+  "w.going": 54,
+  "w.good": 35,
+  "w.goodbye": 19,
+  "w.hand": 8,
+  "w.happy": 21,
+  "w.hard": 10,
+  "w.have": 183,
+  "w.head": 7,
+  "w.hello": 1,
+  "w.help": 171,
+  "w.here": 6,
+  "w.hiking": 11,
+  "w.holiday": 7,
+  "w.home": 21,
+  "w.hospital": 3,
+  "w.hot": 38,
+  "w.how": 61,
+  "w.how_much": 12,
+  "w.hungry": 20,
+  "w.hurts": 48,
+  "w.i": 1529,
+  "w.idea": 7,
+  "w.if": 15,
+  "w.important": 9,
+  "w.in": 43,
+  "w.interesting": 29,
+  "w.is": 365,
+  "w.is_it": 57,
+  "w.it": 71,
+  "w.itchy": 7,
+  "w.juice": 14,
+  "w.kitchen": 3,
+  "w.knee": 7,
+  "w.know": 19,
+  "w.later": 47,
+  "w.learn": 46,
+  "w.leg": 4,
+  "w.lets": 31,
+  "w.library": 8,
+  "w.lie_down": 11,
+  "w.light": 5,
+  "w.like": 64,
+  "w.listen": 16,
+  "w.lonely": 31,
+  "w.look": 10,
+  "w.loud": 5,
+  "w.love": 43,
+  "w.lunch": 17,
+  "w.maybe": 10,
+  "w.me": 238,
+  "w.medicine": 43,
+  "w.mild": 2,
+  "w.miss": 19,
+  "w.moderate": 3,
+  "w.more": 47,
+  "w.morning": 10,
+  "w.mouth": 4,
+  "w.move": 8,
+  "w.movie": 15,
+  "w.much": 25,
+  "w.mum": 25,
+  "w.music": 7,
+  "w.my": 429,
+  "w.myself": 1,
+  "w.nature": 4,
+  "w.neck": 3,
+  "w.need": 141,
+  "w.nervous": 8,
+  "w.new": 4,
+  "w.news": 11,
+  "w.next_week": 8,
+  "w.nice": 10,
+  "w.no": 9,
+  "w.not": 20,
+  "w.now": 147,
+  "w.numb": 5,
+  "w.nurse": 31,
+  "w.of": 1,
+  "w.okay": 34,
+  "w.old": 3,
+  "w.on": 15,
+  "w.open": 16,
+  "w.outdoors": 1,
+  "w.outside": 38,
+  "w.pain": 70,
+  "w.painting": 17,
+  "w.park": 9,
+  "w.phone": 9,
+  "w.photography": 3,
+  "w.pillow": 23,
+  "w.play": 43,
+  "w.please": 359,
+  "w.position": 13,
+  "w.privacy": 1,
+  "w.proud": 11,
+  "w.question": 36,
+  "w.quiet": 3,
+  "w.read": 21,
+  "w.really": 23,
+  "w.rest": 31,
+  "w.right": 13,
+  "w.robots": 15,
+  "w.room": 3,
+  "w.sad": 15,
+  "w.scared": 5,
+  "w.school": 15,
+  "w.science": 10,
+  "w.see": 48,
+  "w.severe": 6,
+  "w.share": 6,
+  "w.sharp": 4,
+  "w.shop": 10,
+  "w.shoulder": 2,
+  "w.show": 23,
+  "w.shower": 8,
+  "w.sick": 12,
+  "w.sing": 7,
+  "w.sister": 6,
+  "w.sit": 20,
+  "w.skin": 5,
+  "w.sleep": 19,
+  "w.slow": 2,
+  "w.slowly": 5,
+  "w.snack": 9,
+  "w.so": 15,
+  "w.some": 58,
+  "w.something": 41,
+  "w.songs": 23,
+  "w.soon": 22,
+  "w.sports": 15,
+  "w.stomach": 10,
+  "w.story": 37,
+  "w.study": 15,
+  "w.swimming": 11,
+  "w.tablet": 18,
+  "w.take": 8,
+  "w.talk": 10,
+  "w.tea": 23,
+  "w.teacher": 12,
+  "w.technology": 6,
+  "w.teeth": 5,
+  "w.tell": 54,
+  "w.temperature": 12,
+  "w.thank_you": 71,
+  "w.that": 105,
+  "w.the": 335,
+  "w.think": 54,
+  "w.thirsty": 12,
+  "w.this": 54,
+  "w.this_week": 5,
+  "w.throat": 3,
+  "w.time": 47,
+  "w.tired": 33,
+  "w.to": 618,
+  "w.today": 119,
+  "w.toilet": 22,
+  "w.tomorrow": 34,
+  "w.tonight": 4,
+  "w.too": 52,
+  "w.travel": 8,
+  "w.trip": 9,
+  "w.turn": 3,
+  "w.tv": 24,
+  "w.tv_show": 6,
+  "w.uncomfortable": 9,
+  "w.understand": 32,
+  "w.up": 20,
+  "w.use": 12,
+  "w.very": 64,
+  "w.video_games": 16,
+  "w.visit": 18,
+  "w.wait": 23,
+  "w.walk": 12,
+  "w.want": 462,
+  "w.was": 43,
+  "w.watch": 88,
+  "w.water": 16,
+  "w.we": 126,
+  "w.well": 14,
+  "w.what": 56,
+  "w.what_time": 19,
+  "w.when": 62,
+  "w.where": 55,
+  "w.who": 25,
+  "w.why": 16,
+  "w.will_you": 24,
+  "w.window": 29,
+  "w.with": 113,
+  "w.work": 10,
+  "w.worried": 10,
+  "w.worse": 8,
+  "w.would": 25,
+  "w.write": 7,
+  "w.wrong": 24,
+  "w.yes": 8,
+  "w.you": 74,
+  "w.your": 46
+ },
+ "bigram": {
+  "<s>": {
+   "w.can": 147,
+   "w.can_you": 123,
+   "w.dad": 1,
+   "w.do_you": 48,
+   "w.goodbye": 19,
+   "w.hello": 1,
+   "w.help": 31,
+   "w.how": 56,
+   "w.how_much": 12,
+   "w.i": 1286,
+   "w.if": 15,
+   "w.is": 12,
+   "w.is_it": 24,
+   "w.it": 28,
+   "w.lets": 31,
+   "w.maybe": 10,
+   "w.my": 95,
+   "w.no": 9,
+   "w.please": 180,
+   "w.see": 25,
+   "w.something": 15,
+   "w.tell": 26,
+   "w.thank_you": 43,
+   "w.that": 41,
+   "w.the": 34,
+   "w.this": 11,
+   "w.today": 18,
+   "w.what": 56,
+   "w.what_time": 19,
+   "w.when": 62,
+   "w.where": 55,
+   "w.who": 25,
+   "w.why": 16,
+   "w.will_you": 24,
+   "w.yes": 8
+  },
+  "w.a": {
+   "w.back": 7,
+   "w.bad": 3,
+   "w.blanket": 7,
+   "w.book": 6,
+   "w.boring": 1,
+   "w.break": 16,
+   "w.doctor": 9,
+   "w.funny": 3,
+   "w.game": 9,
+   "w.good": 6,
+   "w.hard": 3,
+   "w.head": 5,
+   "w.movie": 10,
+   "w.nice": 2,
+   "w.pain": 15,
+   "w.question": 20,
+   "w.shower": 8,
+   "w.snack": 9,
+   "w.stomach": 3,
+   "w.story": 30,
+   "w.temperature": 12,
+   "w.trip": 8,
+   "w.walk": 8
+  },
+  "w.a_little": {
+   "w.better": 9,
+   "w.bored": 2,
+   "w.calm": 1,
+   "w.comfortable": 3,
+   "w.confused": 1,
+   "w.excited": 1,
+   "w.frustrated": 1,
+   "w.lonely": 3,
+   "w.nervous": 1,
+   "w.okay": 1,
+   "w.sad": 1,
+   "w.worried": 1
+  },
+  "w.about": {
+   "w.animals": 2,
+   "w.football": 2,
+   "w.it": 3,
+   "w.my": 1,
+   "w.nature": 1,
+   "w.robots": 9,
+   "w.school": 2,
+   "w.science": 7,
+   "w.sports": 1,
+   "w.technology": 1,
+   "w.the": 3,
+   "w.your": 8
+  },
+  "w.after": {
+   "w.lunch": 6
+  },
+  "w.agree": {
+   "w.with": 1
+  },
+  "w.am": {
+   "w.a_little": 10,
+   "w.angry": 1,
+   "w.better": 2,
+   "w.bored": 2,
+   "w.calm": 2,
+   "w.cold": 5,
+   "w.confused": 1,
+   "w.dizzy": 6,
+   "w.excited": 1,
+   "w.frustrated": 2,
+   "w.good": 9,
+   "w.happy": 1,
+   "w.hot": 2,
+   "w.hungry": 20,
+   "w.in": 5,
+   "w.itchy": 4,
+   "w.lonely": 1,
+   "w.nervous": 2,
+   "w.not": 18,
+   "w.okay": 7,
+   "w.proud": 1,
+   "w.really": 5,
+   "w.sad": 1,
+   "w.scared": 2,
+   "w.sick": 4,
+   "w.so": 8,
+   "w.thirsty": 12,
+   "w.tired": 16,
+   "w.too": 32,
+   "w.uncomfortable": 3,
+   "w.very": 10,
+   "w.well": 5,
+   "w.worried": 3
+  },
+  "w.an": {
+   "w.idea": 1
+  },
+  "w.and": {
+   "w.go": 2,
+   "w.learn": 1,
+   "w.play": 1,
+   "w.share": 1,
+   "w.sleep": 2,
+   "w.use": 3,
+   "w.visit": 1,
+   "w.walk": 1,
+   "w.watch": 6
+  },
+  "w.angry": {
+   "w.because": 1,
+   "w.this": 1
+  },
+  "w.animals": {
+   "w.and": 1,
+   "w.because": 1,
+   "w.but": 1,
+   "w.later": 1,
+   "w.today": 1,
+   "w.with": 1
+  },
+  "w.are": {
+   "w.coming": 5,
+   "w.we": 79
+  },
+  "w.are_you": {
+   "w.today": 14
+  },
+  "w.arm": {
+   "w.hurts": 2
+  },
+  "w.ask": {
+   "w.a": 11,
+   "w.something": 5,
+   "w.you": 3
+  },
+  "w.at": {
+   "w.the": 10
+  },
+  "w.back": {
+   "w.ache": 7,
+   "w.hurts": 3,
+   "w.later": 2
+  },
+  "w.bad": {
+   "w.day": 3
+  },
+  "w.basketball": {
+   "w.tomorrow": 1
+  },
+  "w.bathroom": {
+   "w.now": 3,
+   "w.please": 2
+  },
+  "w.beach": {
+   "w.tomorrow": 2,
+   "w.with": 1
+  },
+  "w.beautiful": {
+   "w.today": 2
+  },
+  "w.because": {
+   "w.i": 72
+  },
+  "w.before": {
+   "w.dinner": 11
+  },
+  "w.better": {
+   "w.because": 3,
+   "w.before": 1,
+   "w.now": 12,
+   "w.today": 4
+  },
+  "w.blanket": {
+   "w.please": 2
+  },
+  "w.book": {
+   "w.is": 3,
+   "w.please": 1,
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.bored": {
+   "w.because": 4,
+   "w.later": 1,
+   "w.now": 1
+  },
+  "w.boring": {
+   "w.day": 1,
+   "w.today": 3
+  },
+  "w.break": {
+   "w.before": 1,
+   "w.but": 2,
+   "w.today": 1,
+   "w.with": 1
+  },
+  "w.breakfast": {
+   "w.please": 3
+  },
+  "w.bring": {
+   "w.me": 16
+  },
+  "w.brother": {
+   "w.is": 1,
+   "w.tomorrow": 2
+  },
+  "w.but": {
+   "w.i": 18
+  },
+  "w.call": {
+   "w.a": 9,
+   "w.dad": 1,
+   "w.mum": 1,
+   "w.my": 27,
+   "w.the": 42
+  },
+  "w.calm": {
+   "w.because": 3
+  },
+  "w.can": {
+   "w.i": 125,
+   "w.we": 47
+  },
+  "w.can_you": {
+   "w.bring": 16,
+   "w.come": 4,
+   "w.explain": 8,
+   "w.give": 14,
+   "w.help": 44,
+   "w.open": 1,
+   "w.show": 23,
+   "w.tell": 10,
+   "w.wait": 3
+  },
+  "w.cannot": {
+   "w.breathe": 11
+  },
+  "w.cant": {
+   "w.breathe": 8
+  },
+  "w.carer": {
+   "w.and": 1,
+   "w.now": 1
+  },
+  "w.change": {
+   "w.my": 13
+  },
+  "w.chest": {
+   "w.hurts": 2,
+   "w.pain": 1
+  },
+  "w.class": {
+   "w.with": 2
+  },
+  "w.close": {
+   "w.the": 23
+  },
+  "w.clothes": {
+   "w.please": 3
+  },
+  "w.coffee": {
+   "w.please": 2
+  },
+  "w.cold": {
+   "w.outside": 5,
+   "w.please": 7,
+   "w.today": 3
+  },
+  "w.come": {
+   "w.back": 2,
+   "w.here": 4
+  },
+  "w.comfortable": {
+   "w.because": 1,
+   "w.this_week": 1
+  },
+  "w.coming": {
+   "w.after": 4,
+   "w.before": 1,
+   "w.in": 1,
+   "w.later": 2,
+   "w.soon": 1,
+   "w.this": 3,
+   "w.this_week": 2,
+   "w.to": 5,
+   "w.today": 13,
+   "w.tomorrow": 3,
+   "w.tonight": 2
+  },
+  "w.computer": {
+   "w.please": 2
+  },
+  "w.confused": {
+   "w.because": 2,
+   "w.today": 1
+  },
+  "w.cooking": {
+   "w.is": 2
+  },
+  "w.cricket": {
+   "w.after": 1,
+   "w.because": 3,
+   "w.before": 1,
+   "w.in": 1,
+   "w.is": 1,
+   "w.later": 1,
+   "w.now": 2,
+   "w.this_week": 1,
+   "w.today": 3,
+   "w.with": 1
+  },
+  "w.dad": {
+   "w.are": 1,
+   "w.is": 6,
+   "w.soon": 1
+  },
+  "w.dance": {
+   "w.and": 1,
+   "w.later": 1,
+   "w.today": 1,
+   "w.with": 1
+  },
+  "w.dinner": {
+   "w.please": 2
+  },
+  "w.disagree": {
+   "w.with": 4
+  },
+  "w.do": {
+   "w.some": 18
+  },
+  "w.do_you": {
+   "w.want": 48
+  },
+  "w.doctor": {
+   "w.appointment": 7,
+   "w.now": 15,
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.doing": {
+   "w.later": 4,
+   "w.now": 4,
+   "w.this": 6,
+   "w.today": 6,
+   "w.tomorrow": 5
+  },
+  "w.dont": {
+   "w.feel": 25,
+   "w.understand": 13,
+   "w.want": 24
+  },
+  "w.drawing": {
+   "w.but": 1,
+   "w.later": 1,
+   "w.today": 2
+  },
+  "w.ears": {
+   "w.hurts": 4
+  },
+  "w.eat": {
+   "w.because": 1,
+   "w.now": 1,
+   "w.this": 1,
+   "w.today": 2,
+   "w.with": 2
+  },
+  "w.enjoy": {
+   "w.animals": 1,
+   "w.art": 1,
+   "w.books": 2,
+   "w.computers": 1,
+   "w.cricket": 1,
+   "w.music": 2,
+   "w.painting": 1,
+   "w.robots": 1,
+   "w.science": 1,
+   "w.swimming": 1,
+   "w.video_games": 1
+  },
+  "w.excited": {
+   "w.because": 1,
+   "w.next_week": 1,
+   "w.now": 1,
+   "w.soon": 1,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.explain": {
+   "w.again": 5,
+   "w.it": 12,
+   "w.slowly": 5,
+   "w.that": 5,
+   "w.the": 6
+  },
+  "w.eyes": {
+   "w.hurts": 3
+  },
+  "w.fallen": {
+   "w.help": 7,
+   "w.please": 5
+  },
+  "w.family": {
+   "w.and": 1,
+   "w.because": 1,
+   "w.but": 1,
+   "w.is": 6,
+   "w.now": 2,
+   "w.this": 1,
+   "w.today": 2,
+   "w.with": 4
+  },
+  "w.favourite": {
+   "w.book": 3,
+   "w.food": 1,
+   "w.game": 2,
+   "w.movie": 4,
+   "w.story": 2
+  },
+  "w.feel": {
+   "w.a_little": 15,
+   "w.angry": 4,
+   "w.better": 19,
+   "w.bored": 9,
+   "w.calm": 10,
+   "w.cold": 4,
+   "w.comfortable": 7,
+   "w.confused": 5,
+   "w.dizzy": 5,
+   "w.excited": 11,
+   "w.frustrated": 8,
+   "w.good": 8,
+   "w.happy": 10,
+   "w.hot": 3,
+   "w.itchy": 3,
+   "w.lonely": 26,
+   "w.much": 6,
+   "w.nervous": 5,
+   "w.numb": 5,
+   "w.okay": 21,
+   "w.proud": 9,
+   "w.really": 5,
+   "w.sad": 9,
+   "w.scared": 3,
+   "w.sick": 8,
+   "w.so": 7,
+   "w.tired": 7,
+   "w.uncomfortable": 6,
+   "w.very": 9,
+   "w.well": 5,
+   "w.worried": 5
+  },
+  "w.finished": {
+   "w.my": 4,
+   "w.the": 9
+  },
+  "w.food": {
+   "w.is": 1,
+   "w.please": 5
+  },
+  "w.foot": {
+   "w.hurts": 2
+  },
+  "w.football": {
+   "w.and": 2,
+   "w.because": 1,
+   "w.but": 2,
+   "w.is": 1,
+   "w.later": 1,
+   "w.today": 2,
+   "w.tomorrow": 1,
+   "w.with": 3
+  },
+  "w.for": {
+   "w.a": 8,
+   "w.a_little": 7,
+   "w.coming": 6,
+   "w.dinner": 5,
+   "w.help": 4,
+   "w.lunch": 5,
+   "w.me": 13,
+   "w.the": 3,
+   "w.your": 13
+  },
+  "w.friend": {
+   "w.is": 4
+  },
+  "w.friends": {
+   "w.are": 2,
+   "w.because": 3,
+   "w.is": 6,
+   "w.later": 1,
+   "w.now": 1,
+   "w.this": 1,
+   "w.today": 2
+  },
+  "w.frustrated": {
+   "w.because": 1
+  },
+  "w.funny": {
+   "w.day": 3
+  },
+  "w.game": {
+   "w.because": 1,
+   "w.is": 2,
+   "w.now": 1,
+   "w.with": 1
+  },
+  "w.garden": {
+   "w.and": 1,
+   "w.but": 1,
+   "w.with": 4
+  },
+  "w.get": {
+   "w.up": 6
+  },
+  "w.getting": {
+   "w.better": 2,
+   "w.worse": 6
+  },
+  "w.give": {
+   "w.me": 32
+  },
+  "w.glasses": {
+   "w.please": 5
+  },
+  "w.go": {
+   "w.for": 8,
+   "w.hiking": 10,
+   "w.home": 15,
+   "w.on": 15,
+   "w.outside": 12,
+   "w.school": 3,
+   "w.swimming": 7,
+   "w.to": 80
+  },
+  "w.going": {
+   "w.home": 6,
+   "w.now": 7,
+   "w.outside": 7,
+   "w.to": 11,
+   "w.today": 4,
+   "w.tomorrow": 4
+  },
+  "w.good": {
+   "w.day": 6,
+   "w.now": 4,
+   "w.thank_you": 9,
+   "w.today": 3
+  },
+  "w.goodbye": {
+   "w.see": 10
+  },
+  "w.hand": {
+   "w.hurts": 5
+  },
+  "w.happy": {
+   "w.because": 5,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.hard": {
+   "w.day": 3,
+   "w.today": 1
+  },
+  "w.have": {
+   "w.a": 72,
+   "w.an": 1,
+   "w.breakfast": 11,
+   "w.chest": 1,
+   "w.coffee": 2,
+   "w.dinner": 9,
+   "w.fallen": 19,
+   "w.finished": 8,
+   "w.food": 6,
+   "w.juice": 5,
+   "w.lunch": 2,
+   "w.more": 6,
+   "w.pain": 15,
+   "w.some": 18,
+   "w.tea": 5,
+   "w.water": 3
+  },
+  "w.head": {
+   "w.ache": 5,
+   "w.hurts": 1
+  },
+  "w.help": {
+   "w.me": 100,
+   "w.now": 20,
+   "w.please": 11
+  },
+  "w.hiking": {
+   "w.and": 1,
+   "w.but": 1,
+   "w.is": 1
+  },
+  "w.home": {
+   "w.and": 2,
+   "w.before": 1,
+   "w.with": 1
+  },
+  "w.hospital": {
+   "w.with": 3
+  },
+  "w.hot": {
+   "w.outside": 7,
+   "w.please": 7,
+   "w.today": 4
+  },
+  "w.how": {
+   "w.are_you": 31,
+   "w.was": 25
+  },
+  "w.how_much": {
+   "w.more": 8,
+   "w.time": 4
+  },
+  "w.hungry": {
+   "w.can": 6,
+   "w.i": 4
+  },
+  "w.hurts": {
+   "w.a_little": 7,
+   "w.again": 9,
+   "w.now": 7,
+   "w.very": 10
+  },
+  "w.i": {
+   "w.agree": 7,
+   "w.am": 203,
+   "w.cannot": 11,
+   "w.cant": 8,
+   "w.dance": 1,
+   "w.disagree": 13,
+   "w.do": 2,
+   "w.dont": 62,
+   "w.enjoy": 13,
+   "w.feel": 232,
+   "w.finished": 11,
+   "w.go": 15,
+   "w.have": 175,
+   "w.know": 19,
+   "w.learn": 1,
+   "w.like": 39,
+   "w.listen": 2,
+   "w.look": 1,
+   "w.love": 43,
+   "w.miss": 19,
+   "w.need": 141,
+   "w.play": 8,
+   "w.rest": 1,
+   "w.sleep": 2,
+   "w.take": 1,
+   "w.talk": 2,
+   "w.think": 54,
+   "w.understand": 19,
+   "w.use": 1,
+   "w.want": 390,
+   "w.watch": 8,
+   "w.would": 25
+  },
+  "w.idea": {
+   "w.and": 1,
+   "w.later": 1,
+   "w.with": 1
+  },
+  "w.if": {
+   "w.it": 15
+  },
+  "w.in": {
+   "w.my": 36,
+   "w.pain": 5,
+   "w.the": 2
+  },
+  "w.interesting": {
+   "w.today": 1
+  },
+  "w.is": {
+   "w.bad": 1,
+   "w.beautiful": 1,
+   "w.better": 5,
+   "w.big": 2,
+   "w.boring": 7,
+   "w.breakfast": 8,
+   "w.busy": 6,
+   "w.cold": 5,
+   "w.coming": 43,
+   "w.dad": 1,
+   "w.different": 5,
+   "w.dinner": 7,
+   "w.dull": 2,
+   "w.easy": 3,
+   "w.fast": 3,
+   "w.funny": 7,
+   "w.getting": 8,
+   "w.good": 10,
+   "w.happy": 1,
+   "w.hard": 2,
+   "w.here": 2,
+   "w.hot": 8,
+   "w.important": 4,
+   "w.interesting": 14,
+   "w.loud": 4,
+   "w.lunch": 4,
+   "w.mild": 2,
+   "w.moderate": 3,
+   "w.mum": 2,
+   "w.my": 35,
+   "w.new": 4,
+   "w.nice": 6,
+   "w.not": 2,
+   "w.old": 2,
+   "w.quiet": 3,
+   "w.really": 13,
+   "w.right": 2,
+   "w.severe": 6,
+   "w.sharp": 4,
+   "w.slow": 1,
+   "w.that": 35,
+   "w.the": 11,
+   "w.this": 8,
+   "w.too": 18,
+   "w.very": 26,
+   "w.worse": 2,
+   "w.wrong": 17
+  },
+  "w.is_it": {
+   "w.cold": 3,
+   "w.hot": 5,
+   "w.my": 3,
+   "w.time": 13
+  },
+  "w.it": {
+   "w.again": 12,
+   "w.is": 56
+  },
+  "w.juice": {
+   "w.please": 6
+  },
+  "w.kitchen": {
+   "w.with": 3
+  },
+  "w.knee": {
+   "w.hurts": 4
+  },
+  "w.know": {
+   "w.the": 19
+  },
+  "w.learn": {
+   "w.about": 22
+  },
+  "w.leg": {
+   "w.hurts": 2
+  },
+  "w.lets": {
+   "w.call": 1,
+   "w.dance": 1,
+   "w.go": 7,
+   "w.listen": 1,
+   "w.look": 2,
+   "w.play": 4,
+   "w.read": 1,
+   "w.see": 1,
+   "w.sleep": 1,
+   "w.study": 1,
+   "w.talk": 1,
+   "w.use": 2,
+   "w.visit": 2,
+   "w.watch": 5,
+   "w.write": 1
+  },
+  "w.library": {
+   "w.tomorrow": 1,
+   "w.with": 4
+  },
+  "w.light": {
+   "w.please": 1
+  },
+  "w.like": {
+   "w.basketball": 1,
+   "w.computers": 2,
+   "w.nature": 2,
+   "w.robots": 2,
+   "w.science": 1,
+   "w.songs": 1,
+   "w.technology": 3,
+   "w.the": 1,
+   "w.to": 49,
+   "w.video_games": 2
+  },
+  "w.listen": {
+   "w.to": 16
+  },
+  "w.lonely": {
+   "w.because": 1,
+   "w.before": 1,
+   "w.i": 10,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.look": {
+   "w.at": 10
+  },
+  "w.loud": {
+   "w.today": 1
+  },
+  "w.love": {
+   "w.a": 2,
+   "w.animals": 1,
+   "w.books": 1,
+   "w.cooking": 1,
+   "w.cricket": 1,
+   "w.drawing": 1,
+   "w.my": 13,
+   "w.painting": 1,
+   "w.robots": 2,
+   "w.songs": 3,
+   "w.sports": 1,
+   "w.swimming": 1,
+   "w.technology": 1,
+   "w.video_games": 2,
+   "w.you": 12
+  },
+  "w.maybe": {
+   "w.please": 4
+  },
+  "w.me": {
+   "w.a": 8,
+   "w.about": 11,
+   "w.again": 2,
+   "w.get": 6,
+   "w.how": 5,
+   "w.juice": 5,
+   "w.lie_down": 5,
+   "w.more": 9,
+   "w.move": 8,
+   "w.my": 22,
+   "w.now": 5,
+   "w.please": 8,
+   "w.sit": 5,
+   "w.some": 9,
+   "w.soon": 4,
+   "w.tea": 3,
+   "w.that": 4,
+   "w.the": 6,
+   "w.tomorrow": 1,
+   "w.water": 1,
+   "w.with": 36
+  },
+  "w.medicine": {
+   "w.now": 12,
+   "w.please": 12
+  },
+  "w.miss": {
+   "w.mum": 1,
+   "w.my": 10,
+   "w.the": 7,
+   "w.you": 1
+  },
+  "w.more": {
+   "w.is_it": 5,
+   "w.time": 30
+  },
+  "w.mouth": {
+   "w.hurts": 1
+  },
+  "w.movie": {
+   "w.is": 4,
+   "w.today": 1,
+   "w.with": 2
+  },
+  "w.much": {
+   "w.better": 6
+  },
+  "w.mum": {
+   "w.are": 2,
+   "w.is": 5,
+   "w.now": 1,
+   "w.tomorrow": 1
+  },
+  "w.music": {
+   "w.now": 2,
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.my": {
+   "w.appointment": 7,
+   "w.arm": 4,
+   "w.back": 5,
+   "w.book": 6,
+   "w.brother": 8,
+   "w.carer": 14,
+   "w.chair": 6,
+   "w.chest": 2,
+   "w.clothes": 12,
+   "w.dad": 14,
+   "w.doctor": 7,
+   "w.ears": 6,
+   "w.eyes": 5,
+   "w.family": 53,
+   "w.favourite": 12,
+   "w.foot": 6,
+   "w.friend": 12,
+   "w.friends": 28,
+   "w.glasses": 11,
+   "w.hand": 8,
+   "w.head": 2,
+   "w.idea": 6,
+   "w.knee": 7,
+   "w.leg": 4,
+   "w.medicine": 43,
+   "w.mouth": 4,
+   "w.mum": 15,
+   "w.neck": 3,
+   "w.phone": 9,
+   "w.pillow": 23,
+   "w.position": 13,
+   "w.room": 3,
+   "w.shoulder": 2,
+   "w.sister": 6,
+   "w.skin": 5,
+   "w.stomach": 7,
+   "w.tablet": 18,
+   "w.teacher": 12,
+   "w.teeth": 5,
+   "w.throat": 3,
+   "w.turn": 3,
+   "w.work": 10
+  },
+  "w.nature": {
+   "w.is": 1
+  },
+  "w.neck": {
+   "w.hurts": 2
+  },
+  "w.need": {
+   "w.a": 7,
+   "w.food": 1,
+   "w.help": 32,
+   "w.more": 24,
+   "w.my": 43,
+   "w.privacy": 1,
+   "w.rest": 1,
+   "w.the": 11,
+   "w.to": 20,
+   "w.water": 1
+  },
+  "w.nervous": {
+   "w.because": 1,
+   "w.today": 1
+  },
+  "w.news": {
+   "w.because": 1,
+   "w.before": 1,
+   "w.is": 1,
+   "w.later": 1
+  },
+  "w.nice": {
+   "w.day": 2,
+   "w.outside": 3,
+   "w.today": 2
+  },
+  "w.no": {
+   "w.please": 2,
+   "w.thank_you": 2
+  },
+  "w.not": {
+   "w.angry": 1,
+   "w.comfortable": 2,
+   "w.happy": 6,
+   "w.okay": 2,
+   "w.sad": 4,
+   "w.tired": 3,
+   "w.too": 2
+  },
+  "w.now": {
+   "w.please": 10
+  },
+  "w.nurse": {
+   "w.now": 14,
+   "w.please": 5
+  },
+  "w.of": {
+   "w.myself": 1
+  },
+  "w.okay": {
+   "w.because": 3,
+   "w.now": 4,
+   "w.thank_you": 7,
+   "w.today": 3
+  },
+  "w.old": {
+   "w.today": 1
+  },
+  "w.on": {
+   "w.a": 8,
+   "w.holiday": 7
+  },
+  "w.open": {
+   "w.the": 16
+  },
+  "w.outside": {
+   "w.because": 1,
+   "w.can": 7,
+   "w.later": 1,
+   "w.now": 1,
+   "w.soon": 1,
+   "w.today": 1,
+   "w.with": 4
+  },
+  "w.pain": {
+   "w.in": 30,
+   "w.is": 34
+  },
+  "w.painting": {
+   "w.and": 1,
+   "w.before": 1,
+   "w.but": 1,
+   "w.is": 3,
+   "w.later": 2,
+   "w.today": 1,
+   "w.with": 1
+  },
+  "w.park": {
+   "w.with": 2
+  },
+  "w.photography": {
+   "w.is": 2
+  },
+  "w.pillow": {
+   "w.please": 5
+  },
+  "w.play": {
+   "w.a": 9,
+   "w.basketball": 3,
+   "w.cricket": 9,
+   "w.football": 8,
+   "w.video_games": 10
+  },
+  "w.please": {
+   "w.call": 58,
+   "w.change": 13,
+   "w.close": 23,
+   "w.explain": 25,
+   "w.give": 18,
+   "w.help": 36,
+   "w.open": 15,
+   "w.slow": 1,
+   "w.wait": 16
+  },
+  "w.privacy": {
+   "w.please": 1
+  },
+  "w.proud": {
+   "w.because": 1,
+   "w.of": 1
+  },
+  "w.question": {
+   "w.please": 2
+  },
+  "w.read": {
+   "w.a": 21
+  },
+  "w.really": {
+   "w.angry": 2,
+   "w.better": 1,
+   "w.bored": 1,
+   "w.comfortable": 1,
+   "w.confused": 1,
+   "w.different": 1,
+   "w.easy": 1,
+   "w.excited": 1,
+   "w.frustrated": 1,
+   "w.hard": 1,
+   "w.interesting": 5,
+   "w.nice": 2,
+   "w.old": 1,
+   "w.proud": 1,
+   "w.right": 1,
+   "w.tired": 1,
+   "w.wrong": 1
+  },
+  "w.rest": {
+   "w.because": 1,
+   "w.but": 1,
+   "w.for": 7,
+   "w.next_week": 1,
+   "w.now": 7,
+   "w.tomorrow": 1
+  },
+  "w.robots": {
+   "w.because": 2,
+   "w.is": 1
+  },
+  "w.room": {
+   "w.with": 3
+  },
+  "w.sad": {
+   "w.because": 1,
+   "w.now": 1,
+   "w.this": 2
+  },
+  "w.scared": {
+   "w.before": 1
+  },
+  "w.school": {
+   "w.with": 3
+  },
+  "w.science": {
+   "w.because": 1,
+   "w.before": 1,
+   "w.but": 1,
+   "w.is": 1,
+   "w.today": 2,
+   "w.with": 2
+  },
+  "w.see": {
+   "w.my": 13,
+   "w.you": 35
+  },
+  "w.share": {
+   "w.my": 6
+  },
+  "w.shop": {
+   "w.because": 1,
+   "w.later": 1,
+   "w.with": 5
+  },
+  "w.shoulder": {
+   "w.hurts": 2
+  },
+  "w.show": {
+   "w.me": 23
+  },
+  "w.shower": {
+   "w.and": 2,
+   "w.because": 2,
+   "w.but": 2
+  },
+  "w.sing": {
+   "w.songs": 7
+  },
+  "w.sister": {
+   "w.is": 2,
+   "w.soon": 1
+  },
+  "w.sit": {
+   "w.in": 6,
+   "w.up": 14
+  },
+  "w.skin": {
+   "w.hurts": 3
+  },
+  "w.sleep": {
+   "w.because": 3,
+   "w.but": 1,
+   "w.later": 1,
+   "w.now": 1,
+   "w.today": 2,
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.slow": {
+   "w.down": 1
+  },
+  "w.snack": {
+   "w.please": 5
+  },
+  "w.so": {
+   "w.angry": 3,
+   "w.better": 1,
+   "w.bored": 1,
+   "w.comfortable": 3,
+   "w.confused": 1,
+   "w.frustrated": 1,
+   "w.happy": 2,
+   "w.okay": 1,
+   "w.tired": 2
+  },
+  "w.some": {
+   "w.drawing": 6,
+   "w.food": 3,
+   "w.juice": 3,
+   "w.painting": 12,
+   "w.songs": 11,
+   "w.tea": 14,
+   "w.water": 9
+  },
+  "w.something": {
+   "w.about": 7,
+   "w.is": 15
+  },
+  "w.songs": {
+   "w.and": 1,
+   "w.because": 3,
+   "w.but": 1,
+   "w.later": 1,
+   "w.with": 3
+  },
+  "w.sports": {
+   "w.and": 1,
+   "w.because": 1,
+   "w.is": 1,
+   "w.now": 1
+  },
+  "w.stomach": {
+   "w.ache": 3,
+   "w.hurts": 5
+  },
+  "w.story": {
+   "w.before": 1,
+   "w.is": 2,
+   "w.later": 3,
+   "w.next_week": 1,
+   "w.today": 1,
+   "w.tomorrow": 2,
+   "w.tonight": 1,
+   "w.with": 5
+  },
+  "w.study": {
+   "w.because": 2,
+   "w.soon": 1,
+   "w.today": 2,
+   "w.with": 3
+  },
+  "w.swimming": {
+   "w.because": 3,
+   "w.is": 1,
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.tablet": {
+   "w.because": 1,
+   "w.now": 2,
+   "w.please": 6
+  },
+  "w.take": {
+   "w.a": 8
+  },
+  "w.talk": {
+   "w.to": 9
+  },
+  "w.tea": {
+   "w.please": 13
+  },
+  "w.teacher": {
+   "w.because": 2,
+   "w.is": 1
+  },
+  "w.technology": {
+   "w.is": 1
+  },
+  "w.teeth": {
+   "w.hurts": 5
+  },
+  "w.tell": {
+   "w.me": 36,
+   "w.you": 18
+  },
+  "w.thank_you": {
+   "w.for": 26,
+   "w.very": 9
+  },
+  "w.that": {
+   "w.again": 9,
+   "w.is": 52,
+   "w.right": 8,
+   "w.wrong": 4
+  },
+  "w.the": {
+   "w.animals": 10,
+   "w.answer": 23,
+   "w.bathroom": 9,
+   "w.beach": 10,
+   "w.book": 4,
+   "w.computer": 18,
+   "w.doctor": 33,
+   "w.door": 10,
+   "w.game": 1,
+   "w.garden": 11,
+   "w.hospital": 3,
+   "w.kitchen": 3,
+   "w.library": 8,
+   "w.light": 5,
+   "w.morning": 2,
+   "w.movie": 1,
+   "w.news": 11,
+   "w.nurse": 31,
+   "w.outdoors": 1,
+   "w.pain": 34,
+   "w.park": 9,
+   "w.photography": 1,
+   "w.question": 16,
+   "w.shop": 10,
+   "w.songs": 1,
+   "w.story": 5,
+   "w.swimming": 1,
+   "w.toilet": 22,
+   "w.trip": 1,
+   "w.tv": 6,
+   "w.tv_show": 6,
+   "w.window": 29
+  },
+  "w.think": {
+   "w.cooking": 2,
+   "w.cricket": 1,
+   "w.football": 1,
+   "w.hiking": 1,
+   "w.i": 12,
+   "w.it": 13,
+   "w.nature": 1,
+   "w.painting": 3,
+   "w.photography": 2,
+   "w.robots": 1,
+   "w.science": 1,
+   "w.sports": 1,
+   "w.swimming": 1,
+   "w.technology": 1,
+   "w.that": 11,
+   "w.the": 1,
+   "w.video_games": 1
+  },
+  "w.thirsty": {
+   "w.can": 4,
+   "w.i": 2
+  },
+  "w.this": {
+   "w.afternoon": 14,
+   "w.evening": 7,
+   "w.is": 11,
+   "w.please": 3
+  },
+  "w.throat": {
+   "w.hurts": 2
+  },
+  "w.time": {
+   "w.for": 10,
+   "w.is_it": 3,
+   "w.please": 6,
+   "w.to": 3
+  },
+  "w.tired": {
+   "w.because": 4
+  },
+  "w.to": {
+   "w.ask": 19,
+   "w.bed": 2,
+   "w.call": 11,
+   "w.class": 2,
+   "w.dance": 5,
+   "w.do": 13,
+   "w.eat": 10,
+   "w.go": 117,
+   "w.have": 8,
+   "w.learn": 43,
+   "w.lie_down": 6,
+   "w.listen": 10,
+   "w.look": 7,
+   "w.mum": 2,
+   "w.music": 5,
+   "w.my": 10,
+   "w.play": 26,
+   "w.read": 13,
+   "w.rest": 29,
+   "w.school": 10,
+   "w.see": 9,
+   "w.share": 4,
+   "w.sing": 6,
+   "w.sit": 15,
+   "w.sleep": 13,
+   "w.some": 11,
+   "w.study": 13,
+   "w.take": 6,
+   "w.talk": 6,
+   "w.tell": 18,
+   "w.the": 74,
+   "w.travel": 8,
+   "w.use": 5,
+   "w.visit": 12,
+   "w.walk": 2,
+   "w.watch": 62,
+   "w.write": 6
+  },
+  "w.today": {
+   "w.can": 8,
+   "w.was": 18
+  },
+  "w.toilet": {
+   "w.now": 8,
+   "w.please": 9
+  },
+  "w.too": {
+   "w.bad": 2,
+   "w.beautiful": 1,
+   "w.boring": 2,
+   "w.cold": 12,
+   "w.different": 4,
+   "w.easy": 2,
+   "w.fast": 1,
+   "w.hard": 4,
+   "w.hot": 20,
+   "w.important": 1,
+   "w.interesting": 2,
+   "w.wrong": 1
+  },
+  "w.travel": {
+   "w.and": 1,
+   "w.because": 1,
+   "w.this_week": 1
+  },
+  "w.trip": {
+   "w.now": 1,
+   "w.soon": 1,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.tv": {
+   "w.and": 1,
+   "w.but": 1,
+   "w.later": 1,
+   "w.now": 1,
+   "w.please": 1,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.tv_show": {
+   "w.later": 1
+  },
+  "w.uncomfortable": {
+   "w.because": 2,
+   "w.soon": 1,
+   "w.tonight": 1
+  },
+  "w.understand": {
+   "w.that": 8,
+   "w.the": 8,
+   "w.this": 9
+  },
+  "w.use": {
+   "w.my": 5,
+   "w.the": 7
+  },
+  "w.very": {
+   "w.bad": 1,
+   "w.boring": 3,
+   "w.comfortable": 1,
+   "w.confused": 4,
+   "w.different": 3,
+   "w.excited": 1,
+   "w.funny": 1,
+   "w.good": 2,
+   "w.happy": 1,
+   "w.important": 4,
+   "w.interesting": 8,
+   "w.lonely": 1,
+   "w.loud": 1,
+   "w.much": 19,
+   "w.okay": 2,
+   "w.right": 2,
+   "w.tired": 4,
+   "w.well": 4,
+   "w.worried": 1,
+   "w.wrong": 1
+  },
+  "w.video_games": {
+   "w.but": 1,
+   "w.is": 1,
+   "w.later": 2,
+   "w.next_week": 1,
+   "w.now": 1,
+   "w.soon": 1
+  },
+  "w.visit": {
+   "w.my": 13
+  },
+  "w.wait": {
+   "w.a_little": 5,
+   "w.for": 13
+  },
+  "w.walk": {
+   "w.after": 1,
+   "w.now": 1,
+   "w.outside": 4,
+   "w.with": 1
+  },
+  "w.want": {
+   "w.a": 2,
+   "w.juice": 1,
+   "w.my": 24,
+   "w.some": 2,
+   "w.tea": 1,
+   "w.the": 5,
+   "w.to": 425,
+   "w.water": 2
+  },
+  "w.was": {
+   "w.a": 18,
+   "w.your": 25
+  },
+  "w.watch": {
+   "w.a": 10,
+   "w.basketball": 1,
+   "w.cricket": 16,
+   "w.football": 15,
+   "w.sports": 12,
+   "w.the": 16,
+   "w.tv": 18
+  },
+  "w.water": {
+   "w.please": 9
+  },
+  "w.we": {
+   "w.call": 1,
+   "w.do": 3,
+   "w.doing": 25,
+   "w.go": 12,
+   "w.going": 54,
+   "w.learn": 1,
+   "w.listen": 3,
+   "w.play": 4,
+   "w.read": 2,
+   "w.see": 3,
+   "w.share": 1,
+   "w.sing": 1,
+   "w.sleep": 1,
+   "w.study": 1,
+   "w.take": 1,
+   "w.talk": 1,
+   "w.use": 1,
+   "w.visit": 3,
+   "w.walk": 1,
+   "w.watch": 7
+  },
+  "w.well": {
+   "w.now": 2,
+   "w.thank_you": 9,
+   "w.today": 1
+  },
+  "w.what": {
+   "w.are": 25,
+   "w.is": 25,
+   "w.is_it": 6
+  },
+  "w.what_time": {
+   "w.is_it": 19
+  },
+  "w.when": {
+   "w.are": 24,
+   "w.is": 38
+  },
+  "w.where": {
+   "w.are": 25,
+   "w.is": 30
+  },
+  "w.who": {
+   "w.is": 25
+  },
+  "w.why": {
+   "w.are": 5,
+   "w.is": 6
+  },
+  "w.will_you": {
+   "w.call": 9,
+   "w.come": 2,
+   "w.help": 4,
+   "w.read": 5,
+   "w.wait": 4
+  },
+  "w.with": {
+   "w.dad": 3,
+   "w.me": 18,
+   "w.mum": 4,
+   "w.my": 56,
+   "w.that": 1,
+   "w.the": 21,
+   "w.this": 5,
+   "w.you": 5
+  },
+  "w.work": {
+   "w.please": 4
+  },
+  "w.worried": {
+   "w.because": 2,
+   "w.this": 1
+  },
+  "w.would": {
+   "w.like": 25
+  },
+  "w.write": {
+   "w.a": 7
+  },
+  "w.wrong": {
+   "w.please": 7,
+   "w.today": 2
+  },
+  "w.yes": {
+   "w.please": 3,
+   "w.thank_you": 1
+  },
+  "w.you": {
+   "w.later": 17,
+   "w.next_week": 4,
+   "w.something": 21,
+   "w.soon": 9,
+   "w.tomorrow": 5
+  },
+  "w.your": {
+   "w.day": 19,
+   "w.evening": 6,
+   "w.help": 13,
+   "w.morning": 8
+  }
+ },
+ "trigram": {
+  "<s> w.can": {
+   "w.i": 115,
+   "w.we": 32
+  },
+  "<s> w.can_you": {
+   "w.bring": 16,
+   "w.come": 4,
+   "w.explain": 8,
+   "w.give": 14,
+   "w.help": 44,
+   "w.open": 1,
+   "w.show": 23,
+   "w.tell": 10,
+   "w.wait": 3
+  },
+  "<s> w.dad": {
+   "w.are": 1
+  },
+  "<s> w.do_you": {
+   "w.want": 48
+  },
+  "<s> w.goodbye": {
+   "w.see": 10
+  },
+  "<s> w.help": {
+   "w.me": 23
+  },
+  "<s> w.how": {
+   "w.are_you": 31,
+   "w.was": 25
+  },
+  "<s> w.how_much": {
+   "w.more": 8,
+   "w.time": 4
+  },
+  "<s> w.i": {
+   "w.agree": 7,
+   "w.am": 188,
+   "w.cannot": 11,
+   "w.cant": 8,
+   "w.disagree": 13,
+   "w.dont": 62,
+   "w.enjoy": 13,
+   "w.feel": 178,
+   "w.finished": 11,
+   "w.have": 87,
+   "w.know": 7,
+   "w.like": 39,
+   "w.love": 43,
+   "w.miss": 1,
+   "w.need": 141,
+   "w.think": 54,
+   "w.understand": 19,
+   "w.want": 379,
+   "w.would": 25
+  },
+  "<s> w.if": {
+   "w.it": 15
+  },
+  "<s> w.is": {
+   "w.that": 12
+  },
+  "<s> w.is_it": {
+   "w.cold": 3,
+   "w.hot": 5,
+   "w.my": 3,
+   "w.time": 13
+  },
+  "<s> w.it": {
+   "w.is": 28
+  },
+  "<s> w.lets": {
+   "w.call": 1,
+   "w.dance": 1,
+   "w.go": 7,
+   "w.listen": 1,
+   "w.look": 2,
+   "w.play": 4,
+   "w.read": 1,
+   "w.see": 1,
+   "w.sleep": 1,
+   "w.study": 1,
+   "w.talk": 1,
+   "w.use": 2,
+   "w.visit": 2,
+   "w.watch": 5,
+   "w.write": 1
+  },
+  "<s> w.maybe": {
+   "w.please": 4
+  },
+  "<s> w.my": {
+   "w.arm": 2,
+   "w.back": 3,
+   "w.brother": 1,
+   "w.chest": 2,
+   "w.dad": 6,
+   "w.ears": 4,
+   "w.eyes": 3,
+   "w.family": 6,
+   "w.favourite": 12,
+   "w.foot": 2,
+   "w.friend": 4,
+   "w.friends": 8,
+   "w.hand": 5,
+   "w.head": 1,
+   "w.knee": 4,
+   "w.leg": 2,
+   "w.mouth": 1,
+   "w.mum": 7,
+   "w.neck": 2,
+   "w.shoulder": 2,
+   "w.sister": 2,
+   "w.skin": 3,
+   "w.stomach": 5,
+   "w.teacher": 1,
+   "w.teeth": 5,
+   "w.throat": 2
+  },
+  "<s> w.no": {
+   "w.please": 2,
+   "w.thank_you": 2
+  },
+  "<s> w.please": {
+   "w.call": 58,
+   "w.change": 13,
+   "w.close": 17,
+   "w.explain": 25,
+   "w.give": 18,
+   "w.help": 24,
+   "w.open": 7,
+   "w.slow": 1,
+   "w.wait": 16
+  },
+  "<s> w.see": {
+   "w.you": 25
+  },
+  "<s> w.something": {
+   "w.is": 15
+  },
+  "<s> w.tell": {
+   "w.me": 26
+  },
+  "<s> w.thank_you": {
+   "w.for": 26,
+   "w.very": 9
+  },
+  "<s> w.that": {
+   "w.is": 41
+  },
+  "<s> w.the": {
+   "w.pain": 34
+  },
+  "<s> w.this": {
+   "w.is": 11
+  },
+  "<s> w.today": {
+   "w.was": 18
+  },
+  "<s> w.what": {
+   "w.are": 25,
+   "w.is": 25,
+   "w.is_it": 6
+  },
+  "<s> w.what_time": {
+   "w.is_it": 19
+  },
+  "<s> w.when": {
+   "w.are": 24,
+   "w.is": 38
+  },
+  "<s> w.where": {
+   "w.are": 25,
+   "w.is": 30
+  },
+  "<s> w.who": {
+   "w.is": 25
+  },
+  "<s> w.why": {
+   "w.are": 5,
+   "w.is": 6
+  },
+  "<s> w.will_you": {
+   "w.call": 9,
+   "w.come": 2,
+   "w.help": 4,
+   "w.read": 5,
+   "w.wait": 4
+  },
+  "<s> w.yes": {
+   "w.please": 3,
+   "w.thank_you": 1
+  },
+  "w.a w.back": {
+   "w.ache": 7
+  },
+  "w.a w.bad": {
+   "w.day": 3
+  },
+  "w.a w.blanket": {
+   "w.please": 2
+  },
+  "w.a w.book": {
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.a w.boring": {
+   "w.day": 1
+  },
+  "w.a w.break": {
+   "w.before": 1,
+   "w.but": 2,
+   "w.today": 1,
+   "w.with": 1
+  },
+  "w.a w.doctor": {
+   "w.now": 6
+  },
+  "w.a w.funny": {
+   "w.day": 3
+  },
+  "w.a w.game": {
+   "w.because": 1,
+   "w.now": 1,
+   "w.with": 1
+  },
+  "w.a w.good": {
+   "w.day": 6
+  },
+  "w.a w.hard": {
+   "w.day": 3
+  },
+  "w.a w.head": {
+   "w.ache": 5
+  },
+  "w.a w.movie": {
+   "w.today": 1,
+   "w.with": 2
+  },
+  "w.a w.nice": {
+   "w.day": 2
+  },
+  "w.a w.pain": {
+   "w.in": 15
+  },
+  "w.a w.shower": {
+   "w.and": 2,
+   "w.because": 2,
+   "w.but": 2
+  },
+  "w.a w.snack": {
+   "w.please": 5
+  },
+  "w.a w.stomach": {
+   "w.ache": 3
+  },
+  "w.a w.story": {
+   "w.before": 1,
+   "w.later": 3,
+   "w.next_week": 1,
+   "w.today": 1,
+   "w.tomorrow": 2,
+   "w.tonight": 1,
+   "w.with": 5
+  },
+  "w.a w.trip": {
+   "w.now": 1,
+   "w.soon": 1,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.a w.walk": {
+   "w.after": 1,
+   "w.now": 1,
+   "w.with": 1
+  },
+  "w.a_little w.better": {
+   "w.now": 4,
+   "w.today": 2
+  },
+  "w.about w.my": {
+   "w.friends": 1
+  },
+  "w.about w.robots": {
+   "w.because": 2
+  },
+  "w.about w.science": {
+   "w.because": 1,
+   "w.before": 1,
+   "w.but": 1,
+   "w.today": 2,
+   "w.with": 2
+  },
+  "w.about w.the": {
+   "w.game": 1,
+   "w.movie": 1,
+   "w.trip": 1
+  },
+  "w.about w.your": {
+   "w.day": 8
+  },
+  "w.agree w.with": {
+   "w.you": 1
+  },
+  "w.am w.a_little": {
+   "w.better": 1,
+   "w.bored": 1,
+   "w.comfortable": 2,
+   "w.confused": 1,
+   "w.frustrated": 1,
+   "w.lonely": 1,
+   "w.nervous": 1,
+   "w.okay": 1,
+   "w.worried": 1
+  },
+  "w.am w.good": {
+   "w.thank_you": 9
+  },
+  "w.am w.hungry": {
+   "w.can": 6,
+   "w.i": 4
+  },
+  "w.am w.in": {
+   "w.pain": 5
+  },
+  "w.am w.not": {
+   "w.angry": 1,
+   "w.comfortable": 2,
+   "w.happy": 6,
+   "w.okay": 2,
+   "w.sad": 4,
+   "w.tired": 3
+  },
+  "w.am w.okay": {
+   "w.thank_you": 7
+  },
+  "w.am w.proud": {
+   "w.of": 1
+  },
+  "w.am w.really": {
+   "w.better": 1,
+   "w.bored": 1,
+   "w.excited": 1,
+   "w.frustrated": 1,
+   "w.tired": 1
+  },
+  "w.am w.so": {
+   "w.angry": 3,
+   "w.better": 1,
+   "w.comfortable": 1,
+   "w.happy": 1,
+   "w.okay": 1,
+   "w.tired": 1
+  },
+  "w.am w.thirsty": {
+   "w.can": 4,
+   "w.i": 2
+  },
+  "w.am w.too": {
+   "w.cold": 12,
+   "w.hot": 20
+  },
+  "w.am w.very": {
+   "w.confused": 2,
+   "w.happy": 1,
+   "w.lonely": 1,
+   "w.okay": 2,
+   "w.well": 4
+  },
+  "w.am w.well": {
+   "w.thank_you": 5
+  },
+  "w.and w.go": {
+   "w.for": 1,
+   "w.to": 1
+  },
+  "w.and w.learn": {
+   "w.about": 1
+  },
+  "w.and w.play": {
+   "w.a": 1
+  },
+  "w.and w.share": {
+   "w.my": 1
+  },
+  "w.and w.use": {
+   "w.the": 3
+  },
+  "w.and w.visit": {
+   "w.my": 1
+  },
+  "w.and w.walk": {
+   "w.outside": 1
+  },
+  "w.and w.watch": {
+   "w.a": 1,
+   "w.sports": 2,
+   "w.the": 3
+  },
+  "w.angry w.because": {
+   "w.i": 1
+  },
+  "w.angry w.this": {
+   "w.evening": 1
+  },
+  "w.animals w.and": {
+   "w.play": 1
+  },
+  "w.animals w.because": {
+   "w.i": 1
+  },
+  "w.animals w.but": {
+   "w.i": 1
+  },
+  "w.animals w.with": {
+   "w.my": 1
+  },
+  "w.are w.coming": {
+   "w.after": 1,
+   "w.this": 2,
+   "w.this_week": 1,
+   "w.today": 1
+  },
+  "w.are w.we": {
+   "w.doing": 25,
+   "w.going": 54
+  },
+  "w.arm w.hurts": {
+   "w.a_little": 1,
+   "w.now": 1
+  },
+  "w.ask w.a": {
+   "w.question": 11
+  },
+  "w.ask w.you": {
+   "w.something": 3
+  },
+  "w.at w.the": {
+   "w.animals": 10
+  },
+  "w.back w.hurts": {
+   "w.a_little": 1,
+   "w.very": 1
+  },
+  "w.beach w.with": {
+   "w.my": 1
+  },
+  "w.because w.i": {
+   "w.am": 15,
+   "w.feel": 36,
+   "w.have": 8,
+   "w.miss": 8,
+   "w.want": 5
+  },
+  "w.better w.because": {
+   "w.i": 3
+  },
+  "w.better w.before": {
+   "w.dinner": 1
+  },
+  "w.book w.is": {
+   "w.interesting": 2,
+   "w.new": 1
+  },
+  "w.book w.with": {
+   "w.my": 1
+  },
+  "w.bored w.because": {
+   "w.i": 4
+  },
+  "w.break w.before": {
+   "w.dinner": 1
+  },
+  "w.break w.but": {
+   "w.i": 2
+  },
+  "w.break w.with": {
+   "w.the": 1
+  },
+  "w.bring w.me": {
+   "w.a": 2,
+   "w.my": 14
+  },
+  "w.brother w.is": {
+   "w.coming": 1
+  },
+  "w.but w.i": {
+   "w.feel": 18
+  },
+  "w.call w.a": {
+   "w.doctor": 9
+  },
+  "w.call w.dad": {
+   "w.soon": 1
+  },
+  "w.call w.mum": {
+   "w.tomorrow": 1
+  },
+  "w.call w.my": {
+   "w.brother": 2,
+   "w.carer": 1,
+   "w.dad": 2,
+   "w.family": 13,
+   "w.friend": 1,
+   "w.mum": 4,
+   "w.sister": 1,
+   "w.teacher": 3
+  },
+  "w.call w.the": {
+   "w.doctor": 17,
+   "w.nurse": 25
+  },
+  "w.calm w.because": {
+   "w.i": 3
+  },
+  "w.can w.i": {
+   "w.dance": 1,
+   "w.do": 2,
+   "w.go": 15,
+   "w.have": 80,
+   "w.learn": 1,
+   "w.listen": 2,
+   "w.look": 1,
+   "w.play": 8,
+   "w.rest": 1,
+   "w.sleep": 2,
+   "w.take": 1,
+   "w.talk": 2,
+   "w.use": 1,
+   "w.watch": 8
+  },
+  "w.can w.we": {
+   "w.call": 1,
+   "w.do": 3,
+   "w.go": 12,
+   "w.learn": 1,
+   "w.listen": 3,
+   "w.play": 4,
+   "w.read": 2,
+   "w.see": 3,
+   "w.share": 1,
+   "w.sing": 1,
+   "w.sleep": 1,
+   "w.study": 1,
+   "w.take": 1,
+   "w.talk": 1,
+   "w.use": 1,
+   "w.visit": 3,
+   "w.walk": 1,
+   "w.watch": 7
+  },
+  "w.can_you w.bring": {
+   "w.me": 16
+  },
+  "w.can_you w.come": {
+   "w.here": 4
+  },
+  "w.can_you w.explain": {
+   "w.it": 8
+  },
+  "w.can_you w.give": {
+   "w.me": 14
+  },
+  "w.can_you w.help": {
+   "w.me": 44
+  },
+  "w.can_you w.open": {
+   "w.the": 1
+  },
+  "w.can_you w.show": {
+   "w.me": 23
+  },
+  "w.can_you w.tell": {
+   "w.me": 10
+  },
+  "w.can_you w.wait": {
+   "w.for": 3
+  },
+  "w.carer w.and": {
+   "w.use": 1
+  },
+  "w.change w.my": {
+   "w.position": 13
+  },
+  "w.chest w.hurts": {
+   "w.now": 2
+  },
+  "w.class w.with": {
+   "w.my": 1,
+   "w.the": 1
+  },
+  "w.close w.the": {
+   "w.door": 7,
+   "w.window": 16
+  },
+  "w.cold w.outside": {
+   "w.can": 2
+  },
+  "w.cold w.please": {
+   "w.close": 3,
+   "w.open": 4
+  },
+  "w.cold w.today": {
+   "w.can": 3
+  },
+  "w.come w.back": {
+   "w.later": 2
+  },
+  "w.comfortable w.because": {
+   "w.i": 1
+  },
+  "w.coming w.after": {
+   "w.lunch": 4
+  },
+  "w.coming w.before": {
+   "w.dinner": 1
+  },
+  "w.coming w.in": {
+   "w.the": 1
+  },
+  "w.coming w.this": {
+   "w.afternoon": 3
+  },
+  "w.coming w.to": {
+   "w.visit": 5
+  },
+  "w.confused w.because": {
+   "w.i": 2
+  },
+  "w.cooking w.is": {
+   "w.good": 1,
+   "w.interesting": 1
+  },
+  "w.cricket w.after": {
+   "w.lunch": 1
+  },
+  "w.cricket w.because": {
+   "w.i": 3
+  },
+  "w.cricket w.before": {
+   "w.dinner": 1
+  },
+  "w.cricket w.in": {
+   "w.the": 1
+  },
+  "w.cricket w.is": {
+   "w.good": 1
+  },
+  "w.cricket w.with": {
+   "w.the": 1
+  },
+  "w.dad w.are": {
+   "w.coming": 1
+  },
+  "w.dad w.is": {
+   "w.busy": 3,
+   "w.coming": 1,
+   "w.funny": 1,
+   "w.nice": 1
+  },
+  "w.dance w.and": {
+   "w.watch": 1
+  },
+  "w.dance w.with": {
+   "w.my": 1
+  },
+  "w.disagree w.with": {
+   "w.you": 4
+  },
+  "w.do w.some": {
+   "w.drawing": 6,
+   "w.painting": 12
+  },
+  "w.do_you w.want": {
+   "w.to": 48
+  },
+  "w.doctor w.with": {
+   "w.the": 1
+  },
+  "w.doing w.this": {
+   "w.afternoon": 6
+  },
+  "w.dont w.feel": {
+   "w.good": 8,
+   "w.okay": 12,
+   "w.well": 5
+  },
+  "w.dont w.understand": {
+   "w.that": 2,
+   "w.the": 5,
+   "w.this": 5
+  },
+  "w.dont w.want": {
+   "w.to": 24
+  },
+  "w.drawing w.but": {
+   "w.i": 1
+  },
+  "w.ears w.hurts": {
+   "w.a_little": 1,
+   "w.very": 1
+  },
+  "w.eat w.because": {
+   "w.i": 1
+  },
+  "w.eat w.this": {
+   "w.afternoon": 1
+  },
+  "w.eat w.with": {
+   "w.me": 1,
+   "w.my": 1
+  },
+  "w.excited w.because": {
+   "w.i": 1
+  },
+  "w.excited w.this": {
+   "w.evening": 1
+  },
+  "w.explain w.it": {
+   "w.again": 12
+  },
+  "w.explain w.that": {
+   "w.again": 5
+  },
+  "w.explain w.the": {
+   "w.question": 6
+  },
+  "w.eyes w.hurts": {
+   "w.a_little": 1
+  },
+  "w.fallen w.please": {
+   "w.help": 5
+  },
+  "w.family w.and": {
+   "w.watch": 1
+  },
+  "w.family w.because": {
+   "w.i": 1
+  },
+  "w.family w.but": {
+   "w.i": 1
+  },
+  "w.family w.is": {
+   "w.coming": 6
+  },
+  "w.family w.this": {
+   "w.evening": 1
+  },
+  "w.family w.with": {
+   "w.me": 1,
+   "w.my": 3
+  },
+  "w.favourite w.book": {
+   "w.is": 3
+  },
+  "w.favourite w.food": {
+   "w.is": 1
+  },
+  "w.favourite w.game": {
+   "w.is": 2
+  },
+  "w.favourite w.movie": {
+   "w.is": 4
+  },
+  "w.favourite w.story": {
+   "w.is": 2
+  },
+  "w.feel w.a_little": {
+   "w.better": 8,
+   "w.bored": 1,
+   "w.calm": 1,
+   "w.comfortable": 1,
+   "w.excited": 1,
+   "w.lonely": 2,
+   "w.sad": 1
+  },
+  "w.feel w.angry": {
+   "w.because": 1,
+   "w.this": 1
+  },
+  "w.feel w.better": {
+   "w.because": 3,
+   "w.before": 1,
+   "w.now": 2,
+   "w.today": 1
+  },
+  "w.feel w.bored": {
+   "w.because": 4,
+   "w.later": 1,
+   "w.now": 1
+  },
+  "w.feel w.calm": {
+   "w.because": 3
+  },
+  "w.feel w.comfortable": {
+   "w.because": 1,
+   "w.this_week": 1
+  },
+  "w.feel w.confused": {
+   "w.because": 2,
+   "w.today": 1
+  },
+  "w.feel w.excited": {
+   "w.because": 1,
+   "w.next_week": 1,
+   "w.now": 1,
+   "w.soon": 1,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.feel w.frustrated": {
+   "w.because": 1
+  },
+  "w.feel w.good": {
+   "w.now": 4,
+   "w.today": 3
+  },
+  "w.feel w.happy": {
+   "w.because": 5,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.feel w.lonely": {
+   "w.because": 1,
+   "w.before": 1,
+   "w.i": 10,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.feel w.much": {
+   "w.better": 6
+  },
+  "w.feel w.nervous": {
+   "w.because": 1,
+   "w.today": 1
+  },
+  "w.feel w.okay": {
+   "w.because": 3,
+   "w.now": 4,
+   "w.today": 3
+  },
+  "w.feel w.proud": {
+   "w.because": 1
+  },
+  "w.feel w.really": {
+   "w.angry": 2,
+   "w.comfortable": 1,
+   "w.confused": 1,
+   "w.proud": 1
+  },
+  "w.feel w.sad": {
+   "w.because": 1,
+   "w.now": 1,
+   "w.this": 2
+  },
+  "w.feel w.scared": {
+   "w.before": 1
+  },
+  "w.feel w.so": {
+   "w.bored": 1,
+   "w.comfortable": 2,
+   "w.confused": 1,
+   "w.frustrated": 1,
+   "w.happy": 1,
+   "w.tired": 1
+  },
+  "w.feel w.tired": {
+   "w.because": 4
+  },
+  "w.feel w.uncomfortable": {
+   "w.because": 2,
+   "w.soon": 1,
+   "w.tonight": 1
+  },
+  "w.feel w.very": {
+   "w.comfortable": 1,
+   "w.confused": 2,
+   "w.excited": 1,
+   "w.tired": 4,
+   "w.worried": 1
+  },
+  "w.feel w.well": {
+   "w.now": 2,
+   "w.today": 1
+  },
+  "w.feel w.worried": {
+   "w.because": 2,
+   "w.this": 1
+  },
+  "w.finished w.my": {
+   "w.work": 4
+  },
+  "w.finished w.the": {
+   "w.book": 4,
+   "w.story": 5
+  },
+  "w.food w.is": {
+   "w.old": 1
+  },
+  "w.football w.and": {
+   "w.go": 1,
+   "w.sleep": 1
+  },
+  "w.football w.because": {
+   "w.i": 1
+  },
+  "w.football w.but": {
+   "w.i": 2
+  },
+  "w.football w.is": {
+   "w.important": 1
+  },
+  "w.football w.with": {
+   "w.me": 2,
+   "w.my": 1
+  },
+  "w.for w.a": {
+   "w.walk": 8
+  },
+  "w.for w.me": {
+   "w.soon": 1,
+   "w.tomorrow": 1
+  },
+  "w.for w.the": {
+   "w.photography": 1,
+   "w.songs": 1,
+   "w.swimming": 1
+  },
+  "w.for w.your": {
+   "w.help": 13
+  },
+  "w.friend w.is": {
+   "w.busy": 1,
+   "w.coming": 2,
+   "w.funny": 1
+  },
+  "w.friends w.are": {
+   "w.coming": 2
+  },
+  "w.friends w.because": {
+   "w.i": 3
+  },
+  "w.friends w.is": {
+   "w.coming": 6
+  },
+  "w.friends w.this": {
+   "w.afternoon": 1
+  },
+  "w.frustrated w.because": {
+   "w.i": 1
+  },
+  "w.game w.because": {
+   "w.i": 1
+  },
+  "w.game w.is": {
+   "w.good": 1,
+   "w.interesting": 1
+  },
+  "w.game w.with": {
+   "w.my": 1
+  },
+  "w.garden w.and": {
+   "w.learn": 1
+  },
+  "w.garden w.but": {
+   "w.i": 1
+  },
+  "w.garden w.with": {
+   "w.me": 1,
+   "w.my": 2,
+   "w.the": 1
+  },
+  "w.give w.me": {
+   "w.juice": 5,
+   "w.my": 8,
+   "w.some": 9,
+   "w.tea": 3,
+   "w.the": 6,
+   "w.water": 1
+  },
+  "w.go w.for": {
+   "w.a": 8
+  },
+  "w.go w.hiking": {
+   "w.and": 1,
+   "w.but": 1
+  },
+  "w.go w.home": {
+   "w.and": 2,
+   "w.before": 1,
+   "w.with": 1
+  },
+  "w.go w.on": {
+   "w.a": 8,
+   "w.holiday": 7
+  },
+  "w.go w.outside": {
+   "w.soon": 1,
+   "w.today": 1,
+   "w.with": 4
+  },
+  "w.go w.school": {
+   "w.with": 3
+  },
+  "w.go w.swimming": {
+   "w.because": 3,
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.go w.to": {
+   "w.bed": 2,
+   "w.class": 2,
+   "w.my": 3,
+   "w.the": 73
+  },
+  "w.going w.to": {
+   "w.school": 10,
+   "w.the": 1
+  },
+  "w.goodbye w.see": {
+   "w.you": 10
+  },
+  "w.hand w.hurts": {
+   "w.a_little": 3,
+   "w.again": 1,
+   "w.very": 1
+  },
+  "w.happy w.because": {
+   "w.i": 5
+  },
+  "w.happy w.this": {
+   "w.evening": 1
+  },
+  "w.have w.a": {
+   "w.back": 7,
+   "w.break": 4,
+   "w.head": 5,
+   "w.pain": 15,
+   "w.question": 9,
+   "w.shower": 8,
+   "w.snack": 9,
+   "w.stomach": 3,
+   "w.temperature": 12
+  },
+  "w.have w.an": {
+   "w.idea": 1
+  },
+  "w.have w.breakfast": {
+   "w.please": 3
+  },
+  "w.have w.chest": {
+   "w.pain": 1
+  },
+  "w.have w.coffee": {
+   "w.please": 2
+  },
+  "w.have w.dinner": {
+   "w.please": 2
+  },
+  "w.have w.fallen": {
+   "w.help": 7,
+   "w.please": 5
+  },
+  "w.have w.finished": {
+   "w.my": 3,
+   "w.the": 4
+  },
+  "w.have w.food": {
+   "w.please": 3
+  },
+  "w.have w.juice": {
+   "w.please": 5
+  },
+  "w.have w.more": {
+   "w.time": 6
+  },
+  "w.have w.pain": {
+   "w.in": 15
+  },
+  "w.have w.some": {
+   "w.food": 3,
+   "w.juice": 1,
+   "w.tea": 8,
+   "w.water": 6
+  },
+  "w.have w.tea": {
+   "w.please": 5
+  },
+  "w.have w.water": {
+   "w.please": 3
+  },
+  "w.help w.me": {
+   "w.get": 6,
+   "w.lie_down": 5,
+   "w.move": 8,
+   "w.now": 5,
+   "w.please": 8,
+   "w.sit": 5,
+   "w.soon": 3,
+   "w.with": 36
+  },
+  "w.help w.now": {
+   "w.please": 10
+  },
+  "w.hiking w.and": {
+   "w.walk": 1
+  },
+  "w.hiking w.but": {
+   "w.i": 1
+  },
+  "w.hiking w.is": {
+   "w.good": 1
+  },
+  "w.home w.and": {
+   "w.go": 1,
+   "w.use": 1
+  },
+  "w.home w.before": {
+   "w.dinner": 1
+  },
+  "w.home w.with": {
+   "w.mum": 1
+  },
+  "w.hospital w.with": {
+   "w.my": 2,
+   "w.the": 1
+  },
+  "w.hot w.outside": {
+   "w.can": 2
+  },
+  "w.hot w.please": {
+   "w.close": 3,
+   "w.open": 4
+  },
+  "w.hot w.today": {
+   "w.can": 4
+  },
+  "w.how w.are_you": {
+   "w.today": 14
+  },
+  "w.how w.was": {
+   "w.your": 25
+  },
+  "w.how_much w.more": {
+   "w.is_it": 5
+  },
+  "w.how_much w.time": {
+   "w.is_it": 3
+  },
+  "w.hungry w.can": {
+   "w.i": 6
+  },
+  "w.hungry w.i": {
+   "w.want": 4
+  },
+  "w.hurts w.very": {
+   "w.much": 10
+  },
+  "w.i w.agree": {
+   "w.with": 1
+  },
+  "w.i w.am": {
+   "w.a_little": 10,
+   "w.angry": 1,
+   "w.better": 2,
+   "w.bored": 2,
+   "w.calm": 2,
+   "w.cold": 5,
+   "w.confused": 1,
+   "w.dizzy": 6,
+   "w.excited": 1,
+   "w.frustrated": 2,
+   "w.good": 9,
+   "w.happy": 1,
+   "w.hot": 2,
+   "w.hungry": 20,
+   "w.in": 5,
+   "w.itchy": 4,
+   "w.lonely": 1,
+   "w.nervous": 2,
+   "w.not": 18,
+   "w.okay": 7,
+   "w.proud": 1,
+   "w.really": 5,
+   "w.sad": 1,
+   "w.scared": 2,
+   "w.sick": 4,
+   "w.so": 8,
+   "w.thirsty": 12,
+   "w.tired": 16,
+   "w.too": 32,
+   "w.uncomfortable": 3,
+   "w.very": 10,
+   "w.well": 5,
+   "w.worried": 3
+  },
+  "w.i w.cannot": {
+   "w.breathe": 11
+  },
+  "w.i w.cant": {
+   "w.breathe": 8
+  },
+  "w.i w.dance": {
+   "w.later": 1
+  },
+  "w.i w.disagree": {
+   "w.with": 4
+  },
+  "w.i w.do": {
+   "w.some": 2
+  },
+  "w.i w.dont": {
+   "w.feel": 25,
+   "w.understand": 13,
+   "w.want": 24
+  },
+  "w.i w.enjoy": {
+   "w.animals": 1,
+   "w.art": 1,
+   "w.books": 2,
+   "w.computers": 1,
+   "w.cricket": 1,
+   "w.music": 2,
+   "w.painting": 1,
+   "w.robots": 1,
+   "w.science": 1,
+   "w.swimming": 1,
+   "w.video_games": 1
+  },
+  "w.i w.feel": {
+   "w.a_little": 15,
+   "w.angry": 4,
+   "w.better": 19,
+   "w.bored": 9,
+   "w.calm": 10,
+   "w.cold": 4,
+   "w.comfortable": 7,
+   "w.confused": 5,
+   "w.dizzy": 5,
+   "w.excited": 11,
+   "w.frustrated": 8,
+   "w.happy": 10,
+   "w.hot": 3,
+   "w.itchy": 3,
+   "w.lonely": 26,
+   "w.much": 6,
+   "w.nervous": 5,
+   "w.numb": 5,
+   "w.okay": 9,
+   "w.proud": 9,
+   "w.really": 5,
+   "w.sad": 9,
+   "w.scared": 3,
+   "w.sick": 8,
+   "w.so": 7,
+   "w.tired": 7,
+   "w.uncomfortable": 6,
+   "w.very": 9,
+   "w.worried": 5
+  },
+  "w.i w.finished": {
+   "w.my": 1,
+   "w.the": 5
+  },
+  "w.i w.go": {
+   "w.home": 9,
+   "w.outside": 3,
+   "w.swimming": 1,
+   "w.to": 2
+  },
+  "w.i w.have": {
+   "w.a": 64,
+   "w.an": 1,
+   "w.breakfast": 11,
+   "w.chest": 1,
+   "w.coffee": 2,
+   "w.dinner": 9,
+   "w.fallen": 19,
+   "w.finished": 8,
+   "w.food": 6,
+   "w.juice": 5,
+   "w.lunch": 2,
+   "w.more": 6,
+   "w.pain": 15,
+   "w.some": 18,
+   "w.tea": 5,
+   "w.water": 3
+  },
+  "w.i w.know": {
+   "w.the": 19
+  },
+  "w.i w.learn": {
+   "w.about": 1
+  },
+  "w.i w.like": {
+   "w.basketball": 1,
+   "w.computers": 2,
+   "w.nature": 2,
+   "w.robots": 2,
+   "w.science": 1,
+   "w.songs": 1,
+   "w.technology": 3,
+   "w.the": 1,
+   "w.to": 24,
+   "w.video_games": 2
+  },
+  "w.i w.listen": {
+   "w.to": 2
+  },
+  "w.i w.look": {
+   "w.at": 1
+  },
+  "w.i w.love": {
+   "w.a": 2,
+   "w.animals": 1,
+   "w.books": 1,
+   "w.cooking": 1,
+   "w.cricket": 1,
+   "w.drawing": 1,
+   "w.my": 13,
+   "w.painting": 1,
+   "w.robots": 2,
+   "w.songs": 3,
+   "w.sports": 1,
+   "w.swimming": 1,
+   "w.technology": 1,
+   "w.video_games": 2,
+   "w.you": 12
+  },
+  "w.i w.miss": {
+   "w.mum": 1,
+   "w.my": 10,
+   "w.the": 7,
+   "w.you": 1
+  },
+  "w.i w.need": {
+   "w.a": 7,
+   "w.food": 1,
+   "w.help": 32,
+   "w.more": 24,
+   "w.my": 43,
+   "w.privacy": 1,
+   "w.rest": 1,
+   "w.the": 11,
+   "w.to": 20,
+   "w.water": 1
+  },
+  "w.i w.play": {
+   "w.a": 1,
+   "w.cricket": 1,
+   "w.video_games": 2
+  },
+  "w.i w.rest": {
+   "w.tomorrow": 1
+  },
+  "w.i w.sleep": {
+   "w.later": 1,
+   "w.tomorrow": 1
+  },
+  "w.i w.take": {
+   "w.a": 1
+  },
+  "w.i w.talk": {
+   "w.to": 2
+  },
+  "w.i w.think": {
+   "w.cooking": 2,
+   "w.cricket": 1,
+   "w.football": 1,
+   "w.hiking": 1,
+   "w.i": 12,
+   "w.it": 13,
+   "w.nature": 1,
+   "w.painting": 3,
+   "w.photography": 2,
+   "w.robots": 1,
+   "w.science": 1,
+   "w.sports": 1,
+   "w.swimming": 1,
+   "w.technology": 1,
+   "w.that": 11,
+   "w.the": 1,
+   "w.video_games": 1
+  },
+  "w.i w.understand": {
+   "w.that": 6,
+   "w.the": 3,
+   "w.this": 4
+  },
+  "w.i w.use": {
+   "w.my": 1
+  },
+  "w.i w.want": {
+   "w.a": 2,
+   "w.juice": 1,
+   "w.my": 24,
+   "w.some": 2,
+   "w.tea": 1,
+   "w.the": 5,
+   "w.to": 353,
+   "w.water": 2
+  },
+  "w.i w.watch": {
+   "w.football": 1,
+   "w.the": 1,
+   "w.tv": 6
+  },
+  "w.i w.would": {
+   "w.like": 25
+  },
+  "w.idea w.and": {
+   "w.watch": 1
+  },
+  "w.idea w.with": {
+   "w.me": 1
+  },
+  "w.if w.it": {
+   "w.is": 15
+  },
+  "w.in w.my": {
+   "w.arm": 2,
+   "w.back": 2,
+   "w.chair": 6,
+   "w.ears": 2,
+   "w.eyes": 2,
+   "w.foot": 4,
+   "w.hand": 3,
+   "w.head": 1,
+   "w.knee": 3,
+   "w.leg": 2,
+   "w.mouth": 3,
+   "w.neck": 1,
+   "w.skin": 2,
+   "w.stomach": 2,
+   "w.throat": 1
+  },
+  "w.in w.the": {
+   "w.morning": 2
+  },
+  "w.is w.beautiful": {
+   "w.today": 1
+  },
+  "w.is w.better": {
+   "w.now": 5
+  },
+  "w.is w.cold": {
+   "w.outside": 2,
+   "w.today": 3
+  },
+  "w.is w.coming": {
+   "w.after": 3,
+   "w.before": 1,
+   "w.in": 1,
+   "w.later": 2,
+   "w.soon": 1,
+   "w.this": 1,
+   "w.this_week": 1,
+   "w.to": 5,
+   "w.today": 12,
+   "w.tomorrow": 3,
+   "w.tonight": 2
+  },
+  "w.is w.getting": {
+   "w.better": 2,
+   "w.worse": 6
+  },
+  "w.is w.hot": {
+   "w.outside": 2,
+   "w.today": 4
+  },
+  "w.is w.my": {
+   "w.appointment": 7,
+   "w.book": 1,
+   "w.brother": 1,
+   "w.carer": 3,
+   "w.clothes": 3,
+   "w.doctor": 7,
+   "w.friend": 1,
+   "w.medicine": 5,
+   "w.phone": 2,
+   "w.pillow": 1,
+   "w.sister": 2,
+   "w.tablet": 1,
+   "w.teacher": 1
+  },
+  "w.is w.nice": {
+   "w.outside": 3,
+   "w.today": 2
+  },
+  "w.is w.not": {
+   "w.too": 2
+  },
+  "w.is w.really": {
+   "w.different": 1,
+   "w.easy": 1,
+   "w.hard": 1,
+   "w.interesting": 5,
+   "w.nice": 2,
+   "w.old": 1,
+   "w.right": 1,
+   "w.wrong": 1
+  },
+  "w.is w.that": {
+   "w.right": 8,
+   "w.wrong": 4
+  },
+  "w.is w.the": {
+   "w.computer": 3,
+   "w.doctor": 1,
+   "w.light": 2,
+   "w.nurse": 2,
+   "w.tv": 3
+  },
+  "w.is w.too": {
+   "w.beautiful": 1,
+   "w.boring": 2,
+   "w.different": 4,
+   "w.easy": 2,
+   "w.fast": 1,
+   "w.hard": 4,
+   "w.important": 1,
+   "w.interesting": 2,
+   "w.wrong": 1
+  },
+  "w.is w.very": {
+   "w.bad": 1,
+   "w.boring": 3,
+   "w.different": 3,
+   "w.funny": 1,
+   "w.good": 2,
+   "w.important": 4,
+   "w.interesting": 8,
+   "w.loud": 1,
+   "w.right": 2,
+   "w.wrong": 1
+  },
+  "w.is w.wrong": {
+   "w.please": 7,
+   "w.today": 1
+  },
+  "w.is_it w.cold": {
+   "w.outside": 3
+  },
+  "w.is_it w.hot": {
+   "w.outside": 5
+  },
+  "w.is_it w.my": {
+   "w.turn": 3
+  },
+  "w.is_it w.time": {
+   "w.for": 10,
+   "w.to": 3
+  },
+  "w.it w.is": {
+   "w.beautiful": 1,
+   "w.big": 1,
+   "w.boring": 1,
+   "w.cold": 5,
+   "w.different": 2,
+   "w.easy": 2,
+   "w.good": 2,
+   "w.hot": 8,
+   "w.important": 1,
+   "w.loud": 2,
+   "w.new": 2,
+   "w.nice": 5,
+   "w.quiet": 2,
+   "w.really": 3,
+   "w.slow": 1,
+   "w.too": 9,
+   "w.very": 8,
+   "w.wrong": 1
+  },
+  "w.kitchen w.with": {
+   "w.mum": 1,
+   "w.my": 1,
+   "w.the": 1
+  },
+  "w.knee w.hurts": {
+   "w.now": 2
+  },
+  "w.know w.the": {
+   "w.answer": 19
+  },
+  "w.learn w.about": {
+   "w.animals": 1,
+   "w.my": 1,
+   "w.nature": 1,
+   "w.robots": 8,
+   "w.school": 2,
+   "w.science": 7,
+   "w.technology": 1,
+   "w.the": 1
+  },
+  "w.leg w.hurts": {
+   "w.again": 1,
+   "w.very": 1
+  },
+  "w.lets w.call": {
+   "w.the": 1
+  },
+  "w.lets w.go": {
+   "w.for": 1,
+   "w.hiking": 3,
+   "w.home": 1,
+   "w.to": 2
+  },
+  "w.lets w.listen": {
+   "w.to": 1
+  },
+  "w.lets w.look": {
+   "w.at": 2
+  },
+  "w.lets w.play": {
+   "w.a": 3,
+   "w.video_games": 1
+  },
+  "w.lets w.read": {
+   "w.a": 1
+  },
+  "w.lets w.see": {
+   "w.my": 1
+  },
+  "w.lets w.talk": {
+   "w.to": 1
+  },
+  "w.lets w.use": {
+   "w.my": 1,
+   "w.the": 1
+  },
+  "w.lets w.visit": {
+   "w.my": 2
+  },
+  "w.lets w.watch": {
+   "w.a": 1,
+   "w.football": 1,
+   "w.sports": 1,
+   "w.the": 1,
+   "w.tv": 1
+  },
+  "w.lets w.write": {
+   "w.a": 1
+  },
+  "w.library w.with": {
+   "w.my": 3,
+   "w.the": 1
+  },
+  "w.like w.the": {
+   "w.outdoors": 1
+  },
+  "w.like w.to": {
+   "w.call": 3,
+   "w.dance": 1,
+   "w.do": 2,
+   "w.eat": 1,
+   "w.go": 20,
+   "w.listen": 2,
+   "w.look": 1,
+   "w.play": 3,
+   "w.read": 3,
+   "w.sing": 1,
+   "w.sleep": 1,
+   "w.study": 1,
+   "w.take": 1,
+   "w.travel": 5,
+   "w.visit": 1,
+   "w.watch": 2,
+   "w.write": 1
+  },
+  "w.listen w.to": {
+   "w.music": 5,
+   "w.some": 11
+  },
+  "w.lonely w.because": {
+   "w.i": 1
+  },
+  "w.lonely w.before": {
+   "w.dinner": 1
+  },
+  "w.lonely w.i": {
+   "w.miss": 10
+  },
+  "w.lonely w.this": {
+   "w.evening": 1
+  },
+  "w.look w.at": {
+   "w.the": 10
+  },
+  "w.love w.a": {
+   "w.story": 2
+  },
+  "w.love w.my": {
+   "w.family": 11,
+   "w.friend": 2
+  },
+  "w.me w.a": {
+   "w.blanket": 2,
+   "w.story": 6
+  },
+  "w.me w.about": {
+   "w.it": 3,
+   "w.your": 8
+  },
+  "w.me w.get": {
+   "w.up": 6
+  },
+  "w.me w.my": {
+   "w.book": 1,
+   "w.clothes": 2,
+   "w.glasses": 3,
+   "w.medicine": 5,
+   "w.phone": 1,
+   "w.pillow": 6,
+   "w.tablet": 4
+  },
+  "w.me w.sit": {
+   "w.up": 5
+  },
+  "w.me w.some": {
+   "w.juice": 2,
+   "w.tea": 4,
+   "w.water": 3
+  },
+  "w.me w.that": {
+   "w.again": 4
+  },
+  "w.me w.the": {
+   "w.computer": 1,
+   "w.light": 2,
+   "w.tv": 3
+  },
+  "w.me w.with": {
+   "w.my": 21,
+   "w.that": 1,
+   "w.the": 9,
+   "w.this": 5
+  },
+  "w.miss w.my": {
+   "w.brother": 2,
+   "w.carer": 2,
+   "w.dad": 2,
+   "w.friends": 1,
+   "w.mum": 2,
+   "w.teacher": 1
+  },
+  "w.miss w.the": {
+   "w.doctor": 5,
+   "w.nurse": 2
+  },
+  "w.more w.time": {
+   "w.please": 6
+  },
+  "w.movie w.is": {
+   "w.good": 1,
+   "w.interesting": 2,
+   "w.old": 1
+  },
+  "w.movie w.with": {
+   "w.me": 1,
+   "w.my": 1
+  },
+  "w.much w.better": {
+   "w.now": 1,
+   "w.today": 1
+  },
+  "w.mum w.are": {
+   "w.coming": 2
+  },
+  "w.mum w.is": {
+   "w.busy": 1,
+   "w.coming": 2,
+   "w.happy": 1,
+   "w.here": 1
+  },
+  "w.music w.with": {
+   "w.me": 1
+  },
+  "w.my w.arm": {
+   "w.hurts": 2
+  },
+  "w.my w.back": {
+   "w.hurts": 3
+  },
+  "w.my w.book": {
+   "w.please": 1
+  },
+  "w.my w.brother": {
+   "w.is": 1,
+   "w.tomorrow": 2
+  },
+  "w.my w.carer": {
+   "w.and": 1,
+   "w.now": 1
+  },
+  "w.my w.chest": {
+   "w.hurts": 2
+  },
+  "w.my w.clothes": {
+   "w.please": 3
+  },
+  "w.my w.dad": {
+   "w.is": 6
+  },
+  "w.my w.doctor": {
+   "w.appointment": 7
+  },
+  "w.my w.ears": {
+   "w.hurts": 4
+  },
+  "w.my w.eyes": {
+   "w.hurts": 3
+  },
+  "w.my w.family": {
+   "w.and": 1,
+   "w.because": 1,
+   "w.but": 1,
+   "w.is": 6,
+   "w.now": 2,
+   "w.this": 1,
+   "w.today": 2,
+   "w.with": 4
+  },
+  "w.my w.favourite": {
+   "w.book": 3,
+   "w.food": 1,
+   "w.game": 2,
+   "w.movie": 4,
+   "w.story": 2
+  },
+  "w.my w.foot": {
+   "w.hurts": 2
+  },
+  "w.my w.friend": {
+   "w.is": 4
+  },
+  "w.my w.friends": {
+   "w.are": 2,
+   "w.because": 3,
+   "w.is": 6,
+   "w.later": 1,
+   "w.now": 1,
+   "w.this": 1,
+   "w.today": 2
+  },
+  "w.my w.glasses": {
+   "w.please": 5
+  },
+  "w.my w.hand": {
+   "w.hurts": 5
+  },
+  "w.my w.head": {
+   "w.hurts": 1
+  },
+  "w.my w.idea": {
+   "w.and": 1,
+   "w.later": 1,
+   "w.with": 1
+  },
+  "w.my w.knee": {
+   "w.hurts": 4
+  },
+  "w.my w.leg": {
+   "w.hurts": 2
+  },
+  "w.my w.medicine": {
+   "w.now": 12,
+   "w.please": 12
+  },
+  "w.my w.mouth": {
+   "w.hurts": 1
+  },
+  "w.my w.mum": {
+   "w.are": 2,
+   "w.is": 5
+  },
+  "w.my w.neck": {
+   "w.hurts": 2
+  },
+  "w.my w.pillow": {
+   "w.please": 5
+  },
+  "w.my w.room": {
+   "w.with": 3
+  },
+  "w.my w.shoulder": {
+   "w.hurts": 2
+  },
+  "w.my w.sister": {
+   "w.is": 2,
+   "w.soon": 1
+  },
+  "w.my w.skin": {
+   "w.hurts": 3
+  },
+  "w.my w.stomach": {
+   "w.hurts": 5
+  },
+  "w.my w.tablet": {
+   "w.because": 1,
+   "w.now": 2,
+   "w.please": 6
+  },
+  "w.my w.teacher": {
+   "w.because": 2,
+   "w.is": 1
+  },
+  "w.my w.teeth": {
+   "w.hurts": 5
+  },
+  "w.my w.throat": {
+   "w.hurts": 2
+  },
+  "w.my w.work": {
+   "w.please": 4
+  },
+  "w.nature w.is": {
+   "w.interesting": 1
+  },
+  "w.neck w.hurts": {
+   "w.again": 1,
+   "w.very": 1
+  },
+  "w.need w.a": {
+   "w.blanket": 3,
+   "w.break": 4
+  },
+  "w.need w.help": {
+   "w.now": 20,
+   "w.please": 11
+  },
+  "w.need w.more": {
+   "w.time": 24
+  },
+  "w.need w.my": {
+   "w.glasses": 3,
+   "w.medicine": 30,
+   "w.phone": 2,
+   "w.pillow": 8
+  },
+  "w.need w.privacy": {
+   "w.please": 1
+  },
+  "w.need w.the": {
+   "w.bathroom": 5,
+   "w.toilet": 6
+  },
+  "w.need w.to": {
+   "w.go": 20
+  },
+  "w.nervous w.because": {
+   "w.i": 1
+  },
+  "w.news w.because": {
+   "w.i": 1
+  },
+  "w.news w.before": {
+   "w.dinner": 1
+  },
+  "w.news w.is": {
+   "w.interesting": 1
+  },
+  "w.nice w.outside": {
+   "w.can": 3
+  },
+  "w.nice w.today": {
+   "w.can": 1
+  },
+  "w.not w.too": {
+   "w.bad": 2
+  },
+  "w.okay w.because": {
+   "w.i": 3
+  },
+  "w.on w.a": {
+   "w.trip": 8
+  },
+  "w.open w.the": {
+   "w.door": 3,
+   "w.window": 13
+  },
+  "w.outside w.because": {
+   "w.i": 1
+  },
+  "w.outside w.can": {
+   "w.we": 7
+  },
+  "w.outside w.with": {
+   "w.dad": 1,
+   "w.mum": 1,
+   "w.my": 2
+  },
+  "w.pain w.in": {
+   "w.my": 30
+  },
+  "w.pain w.is": {
+   "w.better": 5,
+   "w.dull": 2,
+   "w.getting": 8,
+   "w.mild": 2,
+   "w.moderate": 3,
+   "w.not": 2,
+   "w.severe": 6,
+   "w.sharp": 4,
+   "w.worse": 2
+  },
+  "w.painting w.and": {
+   "w.watch": 1
+  },
+  "w.painting w.before": {
+   "w.dinner": 1
+  },
+  "w.painting w.but": {
+   "w.i": 1
+  },
+  "w.painting w.is": {
+   "w.boring": 2,
+   "w.different": 1
+  },
+  "w.painting w.with": {
+   "w.my": 1
+  },
+  "w.park w.with": {
+   "w.mum": 1,
+   "w.the": 1
+  },
+  "w.photography w.is": {
+   "w.boring": 1,
+   "w.interesting": 1
+  },
+  "w.play w.a": {
+   "w.game": 9
+  },
+  "w.play w.basketball": {
+   "w.tomorrow": 1
+  },
+  "w.play w.cricket": {
+   "w.because": 2,
+   "w.before": 1,
+   "w.now": 1,
+   "w.today": 2,
+   "w.with": 1
+  },
+  "w.play w.football": {
+   "w.and": 2,
+   "w.but": 1,
+   "w.later": 1,
+   "w.with": 2
+  },
+  "w.play w.video_games": {
+   "w.but": 1,
+   "w.later": 2,
+   "w.next_week": 1,
+   "w.now": 1,
+   "w.soon": 1
+  },
+  "w.please w.call": {
+   "w.a": 9,
+   "w.my": 12,
+   "w.the": 37
+  },
+  "w.please w.change": {
+   "w.my": 13
+  },
+  "w.please w.close": {
+   "w.the": 23
+  },
+  "w.please w.explain": {
+   "w.again": 5,
+   "w.it": 4,
+   "w.slowly": 5,
+   "w.that": 5,
+   "w.the": 6
+  },
+  "w.please w.give": {
+   "w.me": 18
+  },
+  "w.please w.help": {
+   "w.me": 29
+  },
+  "w.please w.open": {
+   "w.the": 15
+  },
+  "w.please w.slow": {
+   "w.down": 1
+  },
+  "w.please w.wait": {
+   "w.a_little": 5,
+   "w.for": 6
+  },
+  "w.proud w.because": {
+   "w.i": 1
+  },
+  "w.proud w.of": {
+   "w.myself": 1
+  },
+  "w.read w.a": {
+   "w.book": 6,
+   "w.story": 15
+  },
+  "w.really w.interesting": {
+   "w.today": 1
+  },
+  "w.really w.old": {
+   "w.today": 1
+  },
+  "w.rest w.because": {
+   "w.i": 1
+  },
+  "w.rest w.but": {
+   "w.i": 1
+  },
+  "w.rest w.for": {
+   "w.a_little": 7
+  },
+  "w.robots w.because": {
+   "w.i": 2
+  },
+  "w.robots w.is": {
+   "w.important": 1
+  },
+  "w.room w.with": {
+   "w.my": 2,
+   "w.the": 1
+  },
+  "w.sad w.because": {
+   "w.i": 1
+  },
+  "w.sad w.this": {
+   "w.afternoon": 1,
+   "w.evening": 1
+  },
+  "w.scared w.before": {
+   "w.dinner": 1
+  },
+  "w.school w.with": {
+   "w.my": 2,
+   "w.the": 1
+  },
+  "w.science w.because": {
+   "w.i": 1
+  },
+  "w.science w.before": {
+   "w.dinner": 1
+  },
+  "w.science w.but": {
+   "w.i": 1
+  },
+  "w.science w.is": {
+   "w.important": 1
+  },
+  "w.science w.with": {
+   "w.me": 2
+  },
+  "w.see w.my": {
+   "w.family": 7,
+   "w.friends": 6
+  },
+  "w.see w.you": {
+   "w.later": 17,
+   "w.next_week": 4,
+   "w.soon": 9,
+   "w.tomorrow": 5
+  },
+  "w.share w.my": {
+   "w.idea": 6
+  },
+  "w.shop w.because": {
+   "w.i": 1
+  },
+  "w.shop w.with": {
+   "w.dad": 1,
+   "w.me": 1,
+   "w.my": 3
+  },
+  "w.shoulder w.hurts": {
+   "w.again": 1,
+   "w.very": 1
+  },
+  "w.show w.me": {
+   "w.again": 2,
+   "w.how": 5,
+   "w.that": 4
+  },
+  "w.shower w.and": {
+   "w.share": 1,
+   "w.use": 1
+  },
+  "w.shower w.because": {
+   "w.i": 2
+  },
+  "w.shower w.but": {
+   "w.i": 2
+  },
+  "w.sing w.songs": {
+   "w.because": 3,
+   "w.with": 1
+  },
+  "w.sister w.is": {
+   "w.busy": 1,
+   "w.funny": 1
+  },
+  "w.sit w.in": {
+   "w.my": 6
+  },
+  "w.skin w.hurts": {
+   "w.again": 1,
+   "w.very": 1
+  },
+  "w.sleep w.because": {
+   "w.i": 3
+  },
+  "w.sleep w.but": {
+   "w.i": 1
+  },
+  "w.sleep w.with": {
+   "w.me": 1
+  },
+  "w.some w.drawing": {
+   "w.but": 1,
+   "w.later": 1,
+   "w.today": 2
+  },
+  "w.some w.food": {
+   "w.please": 2
+  },
+  "w.some w.juice": {
+   "w.please": 1
+  },
+  "w.some w.painting": {
+   "w.and": 1,
+   "w.before": 1,
+   "w.but": 1,
+   "w.later": 2,
+   "w.today": 1,
+   "w.with": 1
+  },
+  "w.some w.songs": {
+   "w.and": 1,
+   "w.but": 1,
+   "w.later": 1,
+   "w.with": 2
+  },
+  "w.some w.tea": {
+   "w.please": 8
+  },
+  "w.some w.water": {
+   "w.please": 6
+  },
+  "w.something w.about": {
+   "w.animals": 1,
+   "w.football": 2,
+   "w.robots": 1,
+   "w.sports": 1,
+   "w.the": 2
+  },
+  "w.something w.is": {
+   "w.wrong": 15
+  },
+  "w.songs w.and": {
+   "w.watch": 1
+  },
+  "w.songs w.because": {
+   "w.i": 3
+  },
+  "w.songs w.but": {
+   "w.i": 1
+  },
+  "w.songs w.with": {
+   "w.me": 1,
+   "w.my": 2
+  },
+  "w.sports w.and": {
+   "w.visit": 1
+  },
+  "w.sports w.because": {
+   "w.i": 1
+  },
+  "w.sports w.is": {
+   "w.boring": 1
+  },
+  "w.stomach w.hurts": {
+   "w.again": 2,
+   "w.now": 1
+  },
+  "w.story w.before": {
+   "w.dinner": 1
+  },
+  "w.story w.is": {
+   "w.interesting": 1,
+   "w.new": 1
+  },
+  "w.story w.with": {
+   "w.me": 2,
+   "w.my": 2,
+   "w.the": 1
+  },
+  "w.study w.because": {
+   "w.i": 2
+  },
+  "w.study w.with": {
+   "w.me": 2,
+   "w.my": 1
+  },
+  "w.swimming w.because": {
+   "w.i": 3
+  },
+  "w.swimming w.is": {
+   "w.interesting": 1
+  },
+  "w.swimming w.with": {
+   "w.me": 1
+  },
+  "w.tablet w.because": {
+   "w.i": 1
+  },
+  "w.take w.a": {
+   "w.break": 8
+  },
+  "w.talk w.to": {
+   "w.mum": 2,
+   "w.my": 7
+  },
+  "w.teacher w.because": {
+   "w.i": 2
+  },
+  "w.teacher w.is": {
+   "w.here": 1
+  },
+  "w.technology w.is": {
+   "w.boring": 1
+  },
+  "w.teeth w.hurts": {
+   "w.again": 1,
+   "w.now": 1,
+   "w.very": 3
+  },
+  "w.tell w.me": {
+   "w.a": 6,
+   "w.about": 11,
+   "w.more": 9
+  },
+  "w.tell w.you": {
+   "w.something": 18
+  },
+  "w.thank_you w.for": {
+   "w.coming": 6,
+   "w.help": 4,
+   "w.the": 3,
+   "w.your": 13
+  },
+  "w.thank_you w.very": {
+   "w.much": 9
+  },
+  "w.that w.is": {
+   "w.bad": 1,
+   "w.big": 1,
+   "w.easy": 1,
+   "w.fast": 3,
+   "w.funny": 4,
+   "w.good": 3,
+   "w.hard": 1,
+   "w.interesting": 3,
+   "w.loud": 2,
+   "w.quiet": 1,
+   "w.really": 8,
+   "w.right": 2,
+   "w.too": 6,
+   "w.very": 15,
+   "w.wrong": 1
+  },
+  "w.the w.animals": {
+   "w.and": 1,
+   "w.because": 1,
+   "w.but": 1,
+   "w.later": 1,
+   "w.today": 1,
+   "w.with": 1
+  },
+  "w.the w.bathroom": {
+   "w.now": 3,
+   "w.please": 2
+  },
+  "w.the w.beach": {
+   "w.tomorrow": 2,
+   "w.with": 1
+  },
+  "w.the w.computer": {
+   "w.please": 2
+  },
+  "w.the w.doctor": {
+   "w.now": 9,
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.the w.garden": {
+   "w.and": 1,
+   "w.but": 1,
+   "w.with": 4
+  },
+  "w.the w.hospital": {
+   "w.with": 3
+  },
+  "w.the w.kitchen": {
+   "w.with": 3
+  },
+  "w.the w.library": {
+   "w.tomorrow": 1,
+   "w.with": 4
+  },
+  "w.the w.light": {
+   "w.please": 1
+  },
+  "w.the w.news": {
+   "w.because": 1,
+   "w.before": 1,
+   "w.is": 1,
+   "w.later": 1
+  },
+  "w.the w.nurse": {
+   "w.now": 14,
+   "w.please": 5
+  },
+  "w.the w.pain": {
+   "w.is": 34
+  },
+  "w.the w.park": {
+   "w.with": 2
+  },
+  "w.the w.question": {
+   "w.please": 2
+  },
+  "w.the w.shop": {
+   "w.because": 1,
+   "w.later": 1,
+   "w.with": 5
+  },
+  "w.the w.toilet": {
+   "w.now": 8,
+   "w.please": 9
+  },
+  "w.the w.tv": {
+   "w.please": 1
+  },
+  "w.the w.tv_show": {
+   "w.later": 1
+  },
+  "w.think w.cooking": {
+   "w.is": 2
+  },
+  "w.think w.cricket": {
+   "w.is": 1
+  },
+  "w.think w.football": {
+   "w.is": 1
+  },
+  "w.think w.hiking": {
+   "w.is": 1
+  },
+  "w.think w.i": {
+   "w.know": 12
+  },
+  "w.think w.it": {
+   "w.is": 13
+  },
+  "w.think w.nature": {
+   "w.is": 1
+  },
+  "w.think w.painting": {
+   "w.is": 3
+  },
+  "w.think w.photography": {
+   "w.is": 2
+  },
+  "w.think w.robots": {
+   "w.is": 1
+  },
+  "w.think w.science": {
+   "w.is": 1
+  },
+  "w.think w.sports": {
+   "w.is": 1
+  },
+  "w.think w.swimming": {
+   "w.is": 1
+  },
+  "w.think w.technology": {
+   "w.is": 1
+  },
+  "w.think w.that": {
+   "w.is": 11
+  },
+  "w.think w.the": {
+   "w.news": 1
+  },
+  "w.think w.video_games": {
+   "w.is": 1
+  },
+  "w.thirsty w.can": {
+   "w.i": 4
+  },
+  "w.thirsty w.i": {
+   "w.want": 2
+  },
+  "w.this w.is": {
+   "w.different": 2,
+   "w.hard": 1,
+   "w.really": 2,
+   "w.too": 3,
+   "w.very": 3
+  },
+  "w.throat w.hurts": {
+   "w.again": 1
+  },
+  "w.time w.for": {
+   "w.dinner": 5,
+   "w.lunch": 5
+  },
+  "w.time w.to": {
+   "w.go": 3
+  },
+  "w.tired w.because": {
+   "w.i": 4
+  },
+  "w.to w.ask": {
+   "w.a": 11,
+   "w.something": 5,
+   "w.you": 3
+  },
+  "w.to w.call": {
+   "w.my": 10,
+   "w.the": 1
+  },
+  "w.to w.class": {
+   "w.with": 2
+  },
+  "w.to w.dance": {
+   "w.and": 1,
+   "w.today": 1,
+   "w.with": 1
+  },
+  "w.to w.do": {
+   "w.some": 13
+  },
+  "w.to w.eat": {
+   "w.because": 1,
+   "w.now": 1,
+   "w.this": 1,
+   "w.today": 2,
+   "w.with": 2
+  },
+  "w.to w.go": {
+   "w.for": 3,
+   "w.hiking": 6,
+   "w.home": 5,
+   "w.on": 14,
+   "w.outside": 7,
+   "w.school": 3,
+   "w.swimming": 5,
+   "w.to": 71
+  },
+  "w.to w.have": {
+   "w.a": 8
+  },
+  "w.to w.learn": {
+   "w.about": 19
+  },
+  "w.to w.listen": {
+   "w.to": 10
+  },
+  "w.to w.look": {
+   "w.at": 7
+  },
+  "w.to w.mum": {
+   "w.now": 1
+  },
+  "w.to w.music": {
+   "w.now": 2,
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.to w.my": {
+   "w.carer": 2,
+   "w.friends": 4,
+   "w.room": 3,
+   "w.teacher": 1
+  },
+  "w.to w.play": {
+   "w.a": 4,
+   "w.basketball": 3,
+   "w.cricket": 7,
+   "w.football": 7,
+   "w.video_games": 5
+  },
+  "w.to w.read": {
+   "w.a": 13
+  },
+  "w.to w.rest": {
+   "w.because": 1,
+   "w.but": 1,
+   "w.for": 7,
+   "w.next_week": 1,
+   "w.now": 7
+  },
+  "w.to w.see": {
+   "w.my": 9
+  },
+  "w.to w.share": {
+   "w.my": 4
+  },
+  "w.to w.sing": {
+   "w.songs": 6
+  },
+  "w.to w.sit": {
+   "w.in": 6,
+   "w.up": 9
+  },
+  "w.to w.sleep": {
+   "w.because": 3,
+   "w.but": 1,
+   "w.now": 1,
+   "w.today": 1,
+   "w.with": 1
+  },
+  "w.to w.some": {
+   "w.songs": 11
+  },
+  "w.to w.study": {
+   "w.because": 2,
+   "w.soon": 1,
+   "w.today": 1,
+   "w.with": 3
+  },
+  "w.to w.take": {
+   "w.a": 6
+  },
+  "w.to w.talk": {
+   "w.to": 5
+  },
+  "w.to w.tell": {
+   "w.you": 18
+  },
+  "w.to w.the": {
+   "w.bathroom": 4,
+   "w.beach": 10,
+   "w.garden": 11,
+   "w.hospital": 3,
+   "w.kitchen": 3,
+   "w.library": 8,
+   "w.park": 9,
+   "w.shop": 10,
+   "w.toilet": 16
+  },
+  "w.to w.travel": {
+   "w.and": 1,
+   "w.because": 1,
+   "w.this_week": 1
+  },
+  "w.to w.use": {
+   "w.my": 3,
+   "w.the": 2
+  },
+  "w.to w.visit": {
+   "w.my": 7
+  },
+  "w.to w.walk": {
+   "w.outside": 2
+  },
+  "w.to w.watch": {
+   "w.a": 7,
+   "w.basketball": 1,
+   "w.cricket": 14,
+   "w.football": 12,
+   "w.sports": 9,
+   "w.the": 10,
+   "w.tv": 9
+  },
+  "w.to w.write": {
+   "w.a": 6
+  },
+  "w.today w.can": {
+   "w.we": 8
+  },
+  "w.today w.was": {
+   "w.a": 18
+  },
+  "w.too w.beautiful": {
+   "w.today": 1
+  },
+  "w.too w.boring": {
+   "w.today": 2
+  },
+  "w.too w.cold": {
+   "w.please": 7
+  },
+  "w.too w.hard": {
+   "w.today": 1
+  },
+  "w.too w.hot": {
+   "w.please": 7
+  },
+  "w.travel w.and": {
+   "w.watch": 1
+  },
+  "w.travel w.because": {
+   "w.i": 1
+  },
+  "w.trip w.this": {
+   "w.afternoon": 1
+  },
+  "w.tv w.and": {
+   "w.sleep": 1
+  },
+  "w.tv w.but": {
+   "w.i": 1
+  },
+  "w.tv w.this": {
+   "w.afternoon": 1
+  },
+  "w.uncomfortable w.because": {
+   "w.i": 2
+  },
+  "w.understand w.the": {
+   "w.question": 8
+  },
+  "w.use w.my": {
+   "w.tablet": 5
+  },
+  "w.use w.the": {
+   "w.computer": 7
+  },
+  "w.very w.boring": {
+   "w.today": 1
+  },
+  "w.very w.loud": {
+   "w.today": 1
+  },
+  "w.very w.well": {
+   "w.thank_you": 4
+  },
+  "w.very w.wrong": {
+   "w.today": 1
+  },
+  "w.video_games w.but": {
+   "w.i": 1
+  },
+  "w.video_games w.is": {
+   "w.boring": 1
+  },
+  "w.visit w.my": {
+   "w.family": 8,
+   "w.friends": 5
+  },
+  "w.wait w.for": {
+   "w.me": 13
+  },
+  "w.walk w.after": {
+   "w.lunch": 1
+  },
+  "w.walk w.outside": {
+   "w.because": 1,
+   "w.later": 1,
+   "w.now": 1
+  },
+  "w.walk w.with": {
+   "w.dad": 1
+  },
+  "w.want w.a": {
+   "w.blanket": 2
+  },
+  "w.want w.my": {
+   "w.book": 2,
+   "w.clothes": 2,
+   "w.glasses": 1,
+   "w.medicine": 3,
+   "w.phone": 4,
+   "w.pillow": 8,
+   "w.tablet": 4
+  },
+  "w.want w.some": {
+   "w.tea": 2
+  },
+  "w.want w.the": {
+   "w.computer": 4,
+   "w.light": 1
+  },
+  "w.want w.to": {
+   "w.ask": 19,
+   "w.call": 8,
+   "w.dance": 4,
+   "w.do": 11,
+   "w.eat": 9,
+   "w.go": 74,
+   "w.have": 8,
+   "w.learn": 43,
+   "w.lie_down": 6,
+   "w.listen": 8,
+   "w.look": 6,
+   "w.play": 23,
+   "w.read": 10,
+   "w.rest": 29,
+   "w.see": 9,
+   "w.share": 4,
+   "w.sing": 5,
+   "w.sit": 15,
+   "w.sleep": 12,
+   "w.study": 12,
+   "w.take": 5,
+   "w.talk": 6,
+   "w.tell": 18,
+   "w.travel": 3,
+   "w.use": 5,
+   "w.visit": 6,
+   "w.walk": 2,
+   "w.watch": 60,
+   "w.write": 5
+  },
+  "w.was w.a": {
+   "w.bad": 3,
+   "w.boring": 1,
+   "w.funny": 3,
+   "w.good": 6,
+   "w.hard": 3,
+   "w.nice": 2
+  },
+  "w.was w.your": {
+   "w.day": 11,
+   "w.evening": 6,
+   "w.morning": 8
+  },
+  "w.watch w.a": {
+   "w.movie": 10
+  },
+  "w.watch w.cricket": {
+   "w.after": 1,
+   "w.because": 1,
+   "w.in": 1,
+   "w.later": 1,
+   "w.now": 1,
+   "w.this_week": 1,
+   "w.today": 1
+  },
+  "w.watch w.football": {
+   "w.because": 1,
+   "w.but": 1,
+   "w.today": 2,
+   "w.tomorrow": 1,
+   "w.with": 1
+  },
+  "w.watch w.sports": {
+   "w.and": 1,
+   "w.because": 1,
+   "w.now": 1
+  },
+  "w.watch w.the": {
+   "w.news": 10,
+   "w.tv_show": 6
+  },
+  "w.watch w.tv": {
+   "w.and": 1,
+   "w.but": 1,
+   "w.later": 1,
+   "w.now": 1,
+   "w.this": 1,
+   "w.today": 1
+  },
+  "w.we w.call": {
+   "w.my": 1
+  },
+  "w.we w.do": {
+   "w.some": 3
+  },
+  "w.we w.doing": {
+   "w.later": 4,
+   "w.now": 4,
+   "w.this": 6,
+   "w.today": 6,
+   "w.tomorrow": 5
+  },
+  "w.we w.go": {
+   "w.for": 3,
+   "w.hiking": 1,
+   "w.on": 1,
+   "w.outside": 2,
+   "w.swimming": 1,
+   "w.to": 4
+  },
+  "w.we w.going": {
+   "w.home": 6,
+   "w.now": 7,
+   "w.outside": 7,
+   "w.to": 11,
+   "w.today": 4,
+   "w.tomorrow": 4
+  },
+  "w.we w.learn": {
+   "w.about": 1
+  },
+  "w.we w.listen": {
+   "w.to": 3
+  },
+  "w.we w.play": {
+   "w.cricket": 1,
+   "w.football": 1,
+   "w.video_games": 2
+  },
+  "w.we w.read": {
+   "w.a": 2
+  },
+  "w.we w.see": {
+   "w.my": 3
+  },
+  "w.we w.share": {
+   "w.my": 1
+  },
+  "w.we w.sing": {
+   "w.songs": 1
+  },
+  "w.we w.sleep": {
+   "w.today": 1
+  },
+  "w.we w.study": {
+   "w.today": 1
+  },
+  "w.we w.take": {
+   "w.a": 1
+  },
+  "w.we w.talk": {
+   "w.to": 1
+  },
+  "w.we w.use": {
+   "w.the": 1
+  },
+  "w.we w.visit": {
+   "w.my": 3
+  },
+  "w.we w.walk": {
+   "w.outside": 1
+  },
+  "w.we w.watch": {
+   "w.a": 1,
+   "w.cricket": 2,
+   "w.football": 1,
+   "w.the": 1,
+   "w.tv": 2
+  },
+  "w.what w.are": {
+   "w.we": 25
+  },
+  "w.what w.is": {
+   "w.that": 17,
+   "w.this": 8
+  },
+  "w.when w.are": {
+   "w.we": 24
+  },
+  "w.when w.is": {
+   "w.breakfast": 8,
+   "w.dinner": 7,
+   "w.lunch": 4,
+   "w.my": 19
+  },
+  "w.where w.are": {
+   "w.we": 25
+  },
+  "w.where w.is": {
+   "w.dad": 1,
+   "w.mum": 2,
+   "w.my": 16,
+   "w.the": 11
+  },
+  "w.who w.is": {
+   "w.coming": 25
+  },
+  "w.why w.are": {
+   "w.we": 5
+  },
+  "w.why w.is": {
+   "w.that": 6
+  },
+  "w.will_you w.call": {
+   "w.dad": 1,
+   "w.mum": 1,
+   "w.my": 4,
+   "w.the": 3
+  },
+  "w.will_you w.come": {
+   "w.back": 2
+  },
+  "w.will_you w.help": {
+   "w.me": 4
+  },
+  "w.will_you w.read": {
+   "w.a": 5
+  },
+  "w.will_you w.wait": {
+   "w.for": 4
+  },
+  "w.with w.my": {
+   "w.book": 2,
+   "w.brother": 2,
+   "w.carer": 6,
+   "w.clothes": 5,
+   "w.dad": 4,
+   "w.family": 8,
+   "w.friend": 4,
+   "w.friends": 3,
+   "w.glasses": 4,
+   "w.mum": 2,
+   "w.sister": 1,
+   "w.tablet": 4,
+   "w.teacher": 5,
+   "w.work": 6
+  },
+  "w.with w.the": {
+   "w.answer": 4,
+   "w.computer": 3,
+   "w.doctor": 10,
+   "w.nurse": 2,
+   "w.question": 2
+  },
+  "w.with w.this": {
+   "w.please": 3
+  },
+  "w.worried w.because": {
+   "w.i": 2
+  },
+  "w.worried w.this": {
+   "w.evening": 1
+  },
+  "w.would w.like": {
+   "w.to": 25
+  },
+  "w.write w.a": {
+   "w.story": 7
+  },
+  "w.wrong w.please": {
+   "w.help": 7
+  },
+  "w.you w.something": {
+   "w.about": 7
+  }
+ },
+ "backoff": 0.4,
+ "trained": "2026-12-08",
+ "corpus": {
+  "sentences": 2606,
+  "tokens": 12174
+ },
+ "metadata": {
+  "synthetic": true,
+  "note": "Trained only on SYNTHETIC template-generated sentences (ml/generate_dataset.py). Ranks next-word candidates only; infers nothing about the user.",
+  "smoothing": "stupid backoff (Brants et al. 2007), unigram floor for unseen words",
+  "split": "train",
+  "seed": 20261208,
+  "counts": {
+   "unigram_types": 309,
+   "bigram_types": 1142,
+   "trigram_types": 1639
+  },
+  "source": {
+   "corpus_file": "synthetic_corpus.jsonl",
+   "train_sentences": 2606,
+   "test_sentences_not_used": 449
+  }
+ }
+}

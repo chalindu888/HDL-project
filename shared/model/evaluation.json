@@ -1,0 +1,160 @@
+{
+ "synthetic": true,
+ "note": "Held-out SYNTHETIC data and a model-based scanning estimate. Not a user study; no real-user accuracy is claimed.",
+ "model_file": "shared/model/ngram_model.json",
+ "candidates": 365,
+ "corpus": {
+  "seed": 20261208,
+  "templates": 126,
+  "test_templates": [
+   "emergency.chest",
+   "emergency.help_now",
+   "feelings.about",
+   "feelings.proud",
+   "health.is_sore",
+   "health.privacy",
+   "health.worse",
+   "interests.dont_like",
+   "interests.love_activity",
+   "learning.have",
+   "learning.read",
+   "learning.slow",
+   "needs.light",
+   "needs.need_drink",
+   "needs.would_like",
+   "open.need_to",
+   "open.talk_about",
+   "open.together",
+   "open.went",
+   "questions.are_you",
+   "questions.can_we",
+   "questions.when_is",
+   "social.hello",
+   "social.miss",
+   "social.nice_see"
+  ],
+  "sentences": 3055,
+  "train_sentences": 2606,
+  "test_sentences": 449,
+  "dropped_untokenizable": 0,
+  "removed_test_duplicates_of_train": 133,
+  "by_domain": {
+   "emergency": 172,
+   "feelings": 260,
+   "health": 335,
+   "interests": 290,
+   "learning": 256,
+   "needs": 468,
+   "open": 522,
+   "questions": 407,
+   "social": 345
+  }
+ },
+ "accuracy": {
+  "trigram": {
+   "positions": 2096,
+   "top1": 0.2948473282442748,
+   "top3": 0.41030534351145037,
+   "top4": 0.4699427480916031,
+   "mrr": 0.39652059077303947
+  },
+  "bigram": {
+   "positions": 2096,
+   "top1": 0.2786259541984733,
+   "top3": 0.3979007633587786,
+   "top4": 0.4327290076335878,
+   "mrr": 0.3758676325457901
+  },
+  "frequency": {
+   "positions": 2096,
+   "top1": 0.12595419847328243,
+   "top3": 0.21660305343511452,
+   "top4": 0.2562022900763359,
+   "mrr": 0.21493595611497768
+  }
+ },
+ "scanning_estimate": {
+  "none": {
+   "sentences": 449,
+   "words": 2096,
+   "avg_selections_per_sentence": 20.67260579064588,
+   "avg_seconds_per_sentence": 97.88084632516704,
+   "median_seconds_per_sentence": 94.5
+  },
+  "trigram": {
+   "sentences": 449,
+   "words": 2096,
+   "avg_selections_per_sentence": 16.285077951002226,
+   "avg_seconds_per_sentence": 74.6826280623608,
+   "median_seconds_per_sentence": 75.0,
+   "prediction_acceptance_rate_top4": 0.4699427480916031,
+   "word_page_nav_suggestion_rate": 0.14885496183206107
+  },
+  "bigram": {
+   "sentences": 449,
+   "words": 2096,
+   "avg_selections_per_sentence": 16.63251670378619,
+   "avg_seconds_per_sentence": 76.92093541202672,
+   "median_seconds_per_sentence": 75.0,
+   "prediction_acceptance_rate_top4": 0.4327290076335878,
+   "word_page_nav_suggestion_rate": 0.15028625954198474
+  },
+  "frequency": {
+   "sentences": 449,
+   "words": 2096,
+   "avg_selections_per_sentence": 18.280623608017816,
+   "avg_seconds_per_sentence": 92.25835189309576,
+   "median_seconds_per_sentence": 91.5,
+   "prediction_acceptance_rate_top4": 0.2562022900763359,
+   "word_page_nav_suggestion_rate": 0.17509541984732824
+  }
+ },
+ "scanning_assumptions": {
+  "scan_period_s": 1.5,
+  "first_item_dwell_s": 2.25,
+  "items_per_group": 6,
+  "suggestions": 4,
+  "nav_suggestions": 3,
+  "word_group_order": [
+   "wg.pronouns",
+   "wg.verbs",
+   "wg.feelings",
+   "wg.describe",
+   "wg.little",
+   "wg.questions",
+   "wg.time",
+   "wg.people",
+   "wg.things",
+   "wg.places",
+   "wg.interests",
+   "wg.body",
+   "wg.health",
+   "wg.adverbs"
+  ],
+  "select_time": "2.25 + 1.5*position seconds per scan level (press at end of highlight)",
+  "not_modelled": [
+   "phrase completions",
+   "errors",
+   "missed items / loops",
+   "fatigue"
+  ],
+  "kind": "model-based estimate, not a user study"
+ },
+ "latency": {
+  "no_user_model": {
+   "calls": 2646,
+   "candidates": 371,
+   "mean_ms": 0.24164221474783987,
+   "p95_ms": 0.2592999953776598,
+   "max_ms": 0.6085999775677919
+  },
+  "with_user_model": {
+   "calls": 2646,
+   "candidates": 371,
+   "mean_ms": 0.3073169689752916,
+   "p95_ms": 0.33300003269687295,
+   "max_ms": 0.9384999866597354
+  }
+ },
+ "machine": "Windows 11, AMD64, Python 3.14.2"
+}

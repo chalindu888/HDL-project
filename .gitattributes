@@ -1,0 +1,3 @@
+# FPGA memory images must keep LF endings on every platform: $readmemh input
+# and the ML tests that compare them byte-for-byte.
+*.mem text eol=lf

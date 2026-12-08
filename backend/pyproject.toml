@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intellicomm-backend"
+version = "2.0.0"
+description = "IntelliComm 2.0 Python backend: FPGA UART link, scan-page composer, speech and WebSocket server"
+requires-python = ">=3.10"
+dependencies = ["pyserial>=3.5", "websockets>=13.0", "pyttsx3>=2.90"]
+
+[project.scripts]
+intellicomm-backend = "intellicomm_backend.__main__:main"
+
+[tool.setuptools]
+packages = ["intellicomm_backend"]
