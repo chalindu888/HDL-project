@@ -61,7 +61,38 @@ set_property -dict { PACKAGE_PIN T14 IOSTANDARD LVCMOS33 } [get_ports { AN[5] }]
 set_property -dict { PACKAGE_PIN K2  IOSTANDARD LVCMOS33 } [get_ports { AN[6] }]
 set_property -dict { PACKAGE_PIN U13 IOSTANDARD LVCMOS33 } [get_ports { AN[7] }]
 
-## Timing exceptions: asynchronous inputs (synchronized in RTL) and
-## human-visible outputs
-set_false_path -from [get_ports { CPU_RESETN BTNC BTNU BTNL BTNR BTND }]
-set_false_path -to   [get_ports { LED[*] CA CB CC CD CE CF CG DP AN[*] }]
+## USB-UART bridge (protocol v2, 115200 8N1). Names follow the Digilent
+## master XDC: UART_TXD_IN is the PC->FPGA line, UART_RXD_OUT the FPGA->PC line.
+set_property -dict { PACKAGE_PIN C4  IOSTANDARD LVCMOS33 } [get_ports { UART_TXD_IN }]
+set_property -dict { PACKAGE_PIN D4  IOSTANDARD LVCMOS33 } [get_ports { UART_RXD_OUT }]
+
+## External accessibility switch on Pmod JA pin 1 (active low: the switch
+## shorts JA1 to GND; the internal pull-up holds it high when open)
+set_property -dict { PACKAGE_PIN C17 IOSTANDARD LVCMOS33 PULLUP true } [get_ports { JA1 }]
+
+## VGA connector
+set_property -dict { PACKAGE_PIN A3  IOSTANDARD LVCMOS33 } [get_ports { VGA_R[0] }]
+set_property -dict { PACKAGE_PIN B4  IOSTANDARD LVCMOS33 } [get_ports { VGA_R[1] }]
+set_property -dict { PACKAGE_PIN C5  IOSTANDARD LVCMOS33 } [get_ports { VGA_R[2] }]
+set_property -dict { PACKAGE_PIN A4  IOSTANDARD LVCMOS33 } [get_ports { VGA_R[3] }]
+set_property -dict { PACKAGE_PIN C6  IOSTANDARD LVCMOS33 } [get_ports { VGA_G[0] }]
+set_property -dict { PACKAGE_PIN A5  IOSTANDARD LVCMOS33 } [get_ports { VGA_G[1] }]
+set_property -dict { PACKAGE_PIN B6  IOSTANDARD LVCMOS33 } [get_ports { VGA_G[2] }]
+set_property -dict { PACKAGE_PIN A6  IOSTANDARD LVCMOS33 } [get_ports { VGA_G[3] }]
+set_property -dict { PACKAGE_PIN B7  IOSTANDARD LVCMOS33 } [get_ports { VGA_B[0] }]
+set_property -dict { PACKAGE_PIN C7  IOSTANDARD LVCMOS33 } [get_ports { VGA_B[1] }]
+set_property -dict { PACKAGE_PIN D7  IOSTANDARD LVCMOS33 } [get_ports { VGA_B[2] }]
+set_property -dict { PACKAGE_PIN D8  IOSTANDARD LVCMOS33 } [get_ports { VGA_B[3] }]
+set_property -dict { PACKAGE_PIN B11 IOSTANDARD LVCMOS33 } [get_ports { VGA_HS }]
+set_property -dict { PACKAGE_PIN B12 IOSTANDARD LVCMOS33 } [get_ports { VGA_VS }]
+set_false_path -to [get_ports { VGA_R[*] VGA_G[*] VGA_B[*] VGA_HS VGA_VS }]
+
+## Mono audio output (open-drain PWM) and amplifier enable
+set_property -dict { PACKAGE_PIN A11 IOSTANDARD LVCMOS33 } [get_ports { AUD_PWM }]
+set_property -dict { PACKAGE_PIN D12 IOSTANDARD LVCMOS33 } [get_ports { AUD_SD }]
+set_false_path -to [get_ports { AUD_PWM AUD_SD }]
+
+## Timing exceptions: asynchronous inputs (synchronized in RTL), human-visible
+## outputs, and the UART output (115200 baud: about 868 clocks per bit)
+set_false_path -from [get_ports { CPU_RESETN BTNC BTNU BTNL BTNR BTND JA1 UART_TXD_IN }]
+set_false_path -to   [get_ports { LED[*] CA CB CC CD CE CF CG DP AN[*] UART_RXD_OUT }]

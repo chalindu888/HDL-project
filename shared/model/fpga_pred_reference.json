@@ -1,0 +1,586 @@
+{
+ "format": "intellicomm-fpga-pred-v1",
+ "synthetic_training_data": true,
+ "method": "top-3 next words by observed bigram count within the 64-word set; self excluded; ties by id; FF = none; no backoff",
+ "model_trained": "2026-12-08",
+ "index": [
+  "w.i",
+  "w.to",
+  "w.want",
+  "w.my",
+  "w.is",
+  "w.please",
+  "w.the",
+  "w.feel",
+  "w.me",
+  "w.am",
+  "w.a",
+  "w.have",
+  "w.can",
+  "w.help",
+  "w.go",
+  "w.now",
+  "w.need",
+  "w.we",
+  "w.can_you",
+  "w.today",
+  "w.with",
+  "w.that",
+  "w.watch",
+  "w.are",
+  "w.call",
+  "w.you",
+  "w.because",
+  "w.it",
+  "w.thank_you",
+  "w.pain",
+  "w.for",
+  "w.like",
+  "w.very",
+  "w.dont",
+  "w.when",
+  "w.how",
+  "w.some",
+  "w.is_it",
+  "w.what",
+  "w.where",
+  "w.coming",
+  "w.going",
+  "w.tell",
+  "w.think",
+  "w.this",
+  "w.family",
+  "w.too",
+  "w.doctor",
+  "w.do_you",
+  "w.hurts",
+  "w.see",
+  "w.later",
+  "w.more",
+  "w.time",
+  "w.learn",
+  "w.your",
+  "w.better",
+  "w.a_little",
+  "w.in",
+  "w.love",
+  "w.medicine",
+  "w.play",
+  "w.was",
+  "w.something"
+ ],
+ "table": {
+  "w.i": {
+   "fpga_index": 0,
+   "next": [
+    "w.want",
+    "w.feel",
+    "w.am"
+   ],
+   "next_fpga": "020709"
+  },
+  "w.to": {
+   "fpga_index": 1,
+   "next": [
+    "w.go",
+    "w.the",
+    "w.watch"
+   ],
+   "next_fpga": "0E0616"
+  },
+  "w.want": {
+   "fpga_index": 2,
+   "next": [
+    "w.to",
+    "w.my",
+    "w.the"
+   ],
+   "next_fpga": "010306"
+  },
+  "w.my": {
+   "fpga_index": 3,
+   "next": [
+    "w.family",
+    "w.medicine",
+    "w.doctor"
+   ],
+   "next_fpga": "2D3C2F"
+  },
+  "w.is": {
+   "fpga_index": 4,
+   "next": [
+    "w.coming",
+    "w.my",
+    "w.that"
+   ],
+   "next_fpga": "280315"
+  },
+  "w.please": {
+   "fpga_index": 5,
+   "next": [
+    "w.call",
+    "w.help"
+   ],
+   "next_fpga": "180DFF"
+  },
+  "w.the": {
+   "fpga_index": 6,
+   "next": [
+    "w.pain",
+    "w.doctor"
+   ],
+   "next_fpga": "1D2FFF"
+  },
+  "w.feel": {
+   "fpga_index": 7,
+   "next": [
+    "w.better",
+    "w.a_little",
+    "w.very"
+   ],
+   "next_fpga": "383920"
+  },
+  "w.me": {
+   "fpga_index": 8,
+   "next": [
+    "w.with",
+    "w.my",
+    "w.more"
+   ],
+   "next_fpga": "140334"
+  },
+  "w.am": {
+   "fpga_index": 9,
+   "next": [
+    "w.too",
+    "w.a_little",
+    "w.very"
+   ],
+   "next_fpga": "2E3920"
+  },
+  "w.a": {
+   "fpga_index": 10,
+   "next": [
+    "w.pain",
+    "w.doctor"
+   ],
+   "next_fpga": "1D2FFF"
+  },
+  "w.have": {
+   "fpga_index": 11,
+   "next": [
+    "w.a",
+    "w.some",
+    "w.pain"
+   ],
+   "next_fpga": "0A241D"
+  },
+  "w.can": {
+   "fpga_index": 12,
+   "next": [
+    "w.i",
+    "w.we"
+   ],
+   "next_fpga": "0011FF"
+  },
+  "w.help": {
+   "fpga_index": 13,
+   "next": [
+    "w.me",
+    "w.now",
+    "w.please"
+   ],
+   "next_fpga": "080F05"
+  },
+  "w.go": {
+   "fpga_index": 14,
+   "next": [
+    "w.to",
+    "w.for"
+   ],
+   "next_fpga": "011EFF"
+  },
+  "w.now": {
+   "fpga_index": 15,
+   "next": [
+    "w.please"
+   ],
+   "next_fpga": "05FFFF"
+  },
+  "w.need": {
+   "fpga_index": 16,
+   "next": [
+    "w.my",
+    "w.help",
+    "w.more"
+   ],
+   "next_fpga": "030D34"
+  },
+  "w.we": {
+   "fpga_index": 17,
+   "next": [
+    "w.going",
+    "w.go",
+    "w.watch"
+   ],
+   "next_fpga": "290E16"
+  },
+  "w.can_you": {
+   "fpga_index": 18,
+   "next": [
+    "w.help",
+    "w.tell"
+   ],
+   "next_fpga": "0D2AFF"
+  },
+  "w.today": {
+   "fpga_index": 19,
+   "next": [
+    "w.was",
+    "w.can"
+   ],
+   "next_fpga": "3E0CFF"
+  },
+  "w.with": {
+   "fpga_index": 20,
+   "next": [
+    "w.my",
+    "w.the",
+    "w.me"
+   ],
+   "next_fpga": "030608"
+  },
+  "w.that": {
+   "fpga_index": 21,
+   "next": [
+    "w.is"
+   ],
+   "next_fpga": "04FFFF"
+  },
+  "w.watch": {
+   "fpga_index": 22,
+   "next": [
+    "w.the",
+    "w.a"
+   ],
+   "next_fpga": "060AFF"
+  },
+  "w.are": {
+   "fpga_index": 23,
+   "next": [
+    "w.we",
+    "w.coming"
+   ],
+   "next_fpga": "1128FF"
+  },
+  "w.call": {
+   "fpga_index": 24,
+   "next": [
+    "w.the",
+    "w.my",
+    "w.a"
+   ],
+   "next_fpga": "06030A"
+  },
+  "w.you": {
+   "fpga_index": 25,
+   "next": [
+    "w.something",
+    "w.later"
+   ],
+   "next_fpga": "3F33FF"
+  },
+  "w.because": {
+   "fpga_index": 26,
+   "next": [
+    "w.i"
+   ],
+   "next_fpga": "00FFFF"
+  },
+  "w.it": {
+   "fpga_index": 27,
+   "next": [
+    "w.is"
+   ],
+   "next_fpga": "04FFFF"
+  },
+  "w.thank_you": {
+   "fpga_index": 28,
+   "next": [
+    "w.for",
+    "w.very"
+   ],
+   "next_fpga": "1E20FF"
+  },
+  "w.pain": {
+   "fpga_index": 29,
+   "next": [
+    "w.is",
+    "w.in"
+   ],
+   "next_fpga": "043AFF"
+  },
+  "w.for": {
+   "fpga_index": 30,
+   "next": [
+    "w.me",
+    "w.your",
+    "w.a"
+   ],
+   "next_fpga": "08370A"
+  },
+  "w.like": {
+   "fpga_index": 31,
+   "next": [
+    "w.to",
+    "w.the"
+   ],
+   "next_fpga": "0106FF"
+  },
+  "w.very": {
+   "fpga_index": 32,
+   "next": [],
+   "next_fpga": "FFFFFF"
+  },
+  "w.dont": {
+   "fpga_index": 33,
+   "next": [
+    "w.feel",
+    "w.want"
+   ],
+   "next_fpga": "0702FF"
+  },
+  "w.when": {
+   "fpga_index": 34,
+   "next": [
+    "w.is",
+    "w.are"
+   ],
+   "next_fpga": "0417FF"
+  },
+  "w.how": {
+   "fpga_index": 35,
+   "next": [
+    "w.was"
+   ],
+   "next_fpga": "3EFFFF"
+  },
+  "w.some": {
+   "fpga_index": 36,
+   "next": [],
+   "next_fpga": "FFFFFF"
+  },
+  "w.is_it": {
+   "fpga_index": 37,
+   "next": [
+    "w.time",
+    "w.my"
+   ],
+   "next_fpga": "3503FF"
+  },
+  "w.what": {
+   "fpga_index": 38,
+   "next": [
+    "w.are",
+    "w.is",
+    "w.is_it"
+   ],
+   "next_fpga": "170425"
+  },
+  "w.where": {
+   "fpga_index": 39,
+   "next": [
+    "w.is",
+    "w.are"
+   ],
+   "next_fpga": "0417FF"
+  },
+  "w.coming": {
+   "fpga_index": 40,
+   "next": [
+    "w.today",
+    "w.to",
+    "w.this"
+   ],
+   "next_fpga": "13012C"
+  },
+  "w.going": {
+   "fpga_index": 41,
+   "next": [
+    "w.to",
+    "w.now",
+    "w.today"
+   ],
+   "next_fpga": "010F13"
+  },
+  "w.tell": {
+   "fpga_index": 42,
+   "next": [
+    "w.me",
+    "w.you"
+   ],
+   "next_fpga": "0819FF"
+  },
+  "w.think": {
+   "fpga_index": 43,
+   "next": [
+    "w.it",
+    "w.i",
+    "w.that"
+   ],
+   "next_fpga": "1B0015"
+  },
+  "w.this": {
+   "fpga_index": 44,
+   "next": [
+    "w.is",
+    "w.please"
+   ],
+   "next_fpga": "0405FF"
+  },
+  "w.family": {
+   "fpga_index": 45,
+   "next": [
+    "w.is",
+    "w.with",
+    "w.now"
+   ],
+   "next_fpga": "04140F"
+  },
+  "w.too": {
+   "fpga_index": 46,
+   "next": [],
+   "next_fpga": "FFFFFF"
+  },
+  "w.doctor": {
+   "fpga_index": 47,
+   "next": [
+    "w.now",
+    "w.with"
+   ],
+   "next_fpga": "0F14FF"
+  },
+  "w.do_you": {
+   "fpga_index": 48,
+   "next": [
+    "w.want"
+   ],
+   "next_fpga": "02FFFF"
+  },
+  "w.hurts": {
+   "fpga_index": 49,
+   "next": [
+    "w.very",
+    "w.a_little",
+    "w.now"
+   ],
+   "next_fpga": "20390F"
+  },
+  "w.see": {
+   "fpga_index": 50,
+   "next": [
+    "w.you",
+    "w.my"
+   ],
+   "next_fpga": "1903FF"
+  },
+  "w.later": {
+   "fpga_index": 51,
+   "next": [],
+   "next_fpga": "FFFFFF"
+  },
+  "w.more": {
+   "fpga_index": 52,
+   "next": [
+    "w.time",
+    "w.is_it"
+   ],
+   "next_fpga": "3525FF"
+  },
+  "w.time": {
+   "fpga_index": 53,
+   "next": [
+    "w.for",
+    "w.please",
+    "w.is_it"
+   ],
+   "next_fpga": "1E0525"
+  },
+  "w.learn": {
+   "fpga_index": 54,
+   "next": [],
+   "next_fpga": "FFFFFF"
+  },
+  "w.your": {
+   "fpga_index": 55,
+   "next": [
+    "w.help"
+   ],
+   "next_fpga": "0DFFFF"
+  },
+  "w.better": {
+   "fpga_index": 56,
+   "next": [
+    "w.now",
+    "w.today",
+    "w.because"
+   ],
+   "next_fpga": "0F131A"
+  },
+  "w.a_little": {
+   "fpga_index": 57,
+   "next": [
+    "w.better"
+   ],
+   "next_fpga": "38FFFF"
+  },
+  "w.in": {
+   "fpga_index": 58,
+   "next": [
+    "w.my",
+    "w.pain",
+    "w.the"
+   ],
+   "next_fpga": "031D06"
+  },
+  "w.love": {
+   "fpga_index": 59,
+   "next": [
+    "w.my",
+    "w.you",
+    "w.a"
+   ],
+   "next_fpga": "03190A"
+  },
+  "w.medicine": {
+   "fpga_index": 60,
+   "next": [
+    "w.now",
+    "w.please"
+   ],
+   "next_fpga": "0F05FF"
+  },
+  "w.play": {
+   "fpga_index": 61,
+   "next": [
+    "w.a"
+   ],
+   "next_fpga": "0AFFFF"
+  },
+  "w.was": {
+   "fpga_index": 62,
+   "next": [
+    "w.your",
+    "w.a"
+   ],
+   "next_fpga": "370AFF"
+  },
+  "w.something": {
+   "fpga_index": 63,
+   "next": [
+    "w.is"
+   ],
+   "next_fpga": "04FFFF"
+  }
+ }
+}

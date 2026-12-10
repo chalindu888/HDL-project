@@ -1,0 +1,1871 @@
+{
+ "version": 1,
+ "dataset": "phrases",
+ "items": [
+  {
+   "id": "p.i_need_water",
+   "text": "I need water.",
+   "speech": "I need water.",
+   "category": "cat.needs",
+   "icon": "💧",
+   "priority": 100,
+   "tokens": [
+    "w.i",
+    "w.need",
+    "w.water"
+   ],
+   "legacy_id": 6,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_hungry",
+   "text": "I am hungry.",
+   "speech": "I am hungry.",
+   "category": "cat.needs",
+   "icon": "🍽️",
+   "priority": 96,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.hungry"
+   ],
+   "legacy_id": 7,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_need_food",
+   "text": "I need food.",
+   "speech": "I need food.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 92,
+   "tokens": [
+    "w.i",
+    "w.need",
+    "w.food"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_need_rest",
+   "text": "I need rest.",
+   "speech": "I need rest.",
+   "category": "cat.needs",
+   "icon": "🛏️",
+   "priority": 88,
+   "tokens": [
+    "w.i",
+    "w.need",
+    "w.rest"
+   ],
+   "legacy_id": 9,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_need_the_bathroom",
+   "text": "I need the bathroom.",
+   "speech": "I need the bathroom.",
+   "category": "cat.needs",
+   "icon": "🚻",
+   "priority": 84,
+   "tokens": [
+    "w.i",
+    "w.need",
+    "w.the",
+    "w.bathroom"
+   ],
+   "legacy_id": 8,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_need_help",
+   "text": "I need help.",
+   "speech": "I need help.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 80,
+   "tokens": [
+    "w.i",
+    "w.need",
+    "w.help"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_uncomfortable",
+   "text": "I am uncomfortable.",
+   "speech": "I am uncomfortable.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 76,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.uncomfortable"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_thirsty",
+   "text": "I am thirsty.",
+   "speech": "I am thirsty.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 72,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.thirsty"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_tired",
+   "text": "I am tired.",
+   "speech": "I am tired.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 68,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.tired"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_sit_up",
+   "text": "I want to sit up.",
+   "speech": "I want to sit up.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 64,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.sit",
+    "w.up"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_lie_down",
+   "text": "I want to lie down.",
+   "speech": "I want to lie down.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 60,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.lie_down"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.please_change_my_position",
+   "text": "Please change my position.",
+   "speech": "Please change my position.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 56,
+   "tokens": [
+    "w.please",
+    "w.change",
+    "w.my",
+    "w.position"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_too_cold",
+   "text": "I am too cold.",
+   "speech": "I am too cold.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 52,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.too",
+    "w.cold"
+   ],
+   "legacy_id": 11,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_too_hot",
+   "text": "I am too hot.",
+   "speech": "I am too hot.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 48,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.too",
+    "w.hot"
+   ],
+   "legacy_id": 10,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.can_you_open_the_window",
+   "text": "Can you open the window?",
+   "speech": "Can you open the window?",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 44,
+   "tokens": [
+    "w.can_you",
+    "w.open",
+    "w.the",
+    "w.window"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_my_phone",
+   "text": "I want my phone.",
+   "speech": "I want my phone.",
+   "category": "cat.needs",
+   "icon": "",
+   "priority": 40,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.my",
+    "w.phone"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_feel_happy",
+   "text": "I feel happy.",
+   "speech": "I feel happy.",
+   "category": "cat.feelings",
+   "icon": "😊",
+   "priority": 100,
+   "tokens": [
+    "w.i",
+    "w.feel",
+    "w.happy"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_feel_sad",
+   "text": "I feel sad.",
+   "speech": "I feel sad.",
+   "category": "cat.feelings",
+   "icon": "😢",
+   "priority": 96,
+   "tokens": [
+    "w.i",
+    "w.feel",
+    "w.sad"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_worried",
+   "text": "I am worried.",
+   "speech": "I am worried.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 91,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.worried"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_excited",
+   "text": "I am excited.",
+   "speech": "I am excited.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 87,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.excited"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_frustrated",
+   "text": "I am frustrated.",
+   "speech": "I am frustrated.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 82,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.frustrated"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_feel_lonely",
+   "text": "I feel lonely.",
+   "speech": "I feel lonely.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 77,
+   "tokens": [
+    "w.i",
+    "w.feel",
+    "w.lonely"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_scared",
+   "text": "I am scared.",
+   "speech": "I am scared.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 73,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.scared"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_dont_feel_well",
+   "text": "I don't feel well.",
+   "speech": "I don't feel well.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 68,
+   "tokens": [
+    "w.i",
+    "w.dont",
+    "w.feel",
+    "w.well"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_feel_calm",
+   "text": "I feel calm.",
+   "speech": "I feel calm.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 64,
+   "tokens": [
+    "w.i",
+    "w.feel",
+    "w.calm"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_bored",
+   "text": "I am bored.",
+   "speech": "I am bored.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 59,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.bored"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_proud_of_myself",
+   "text": "I am proud of myself.",
+   "speech": "I am proud of myself.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 54,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.proud",
+    "w.of",
+    "w.myself"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_angry",
+   "text": "I am angry.",
+   "speech": "I am angry.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 50,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.angry"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_feel_better_now",
+   "text": "I feel better now.",
+   "speech": "I feel better now.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 45,
+   "tokens": [
+    "w.i",
+    "w.feel",
+    "w.better",
+    "w.now"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_confused",
+   "text": "I am confused.",
+   "speech": "I am confused.",
+   "category": "cat.feelings",
+   "icon": "",
+   "priority": 40,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.confused"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.hello",
+   "text": "Hello.",
+   "speech": "Hello.",
+   "category": "cat.social",
+   "icon": "👋",
+   "priority": 100,
+   "tokens": [
+    "w.hello"
+   ],
+   "legacy_id": 5,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.goodbye",
+   "text": "Goodbye.",
+   "speech": "Goodbye.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 97,
+   "tokens": [
+    "w.goodbye"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.how_are_you",
+   "text": "How are you?",
+   "speech": "How are you?",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 94,
+   "tokens": [
+    "w.how",
+    "w.are_you"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_okay_thank_you",
+   "text": "I am okay, thank you.",
+   "speech": "I am okay, thank you.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 91,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.okay",
+    "w.thank_you"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_miss_you",
+   "text": "I miss you.",
+   "speech": "I miss you.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 88,
+   "tokens": [
+    "w.i",
+    "w.miss",
+    "w.you"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.thank_you",
+   "text": "Thank you.",
+   "speech": "Thank you.",
+   "category": "cat.social",
+   "icon": "🙏",
+   "priority": 85,
+   "tokens": [
+    "w.thank_you"
+   ],
+   "legacy_id": 2,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.please",
+   "text": "Please.",
+   "speech": "Please.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 82,
+   "tokens": [
+    "w.please"
+   ],
+   "legacy_id": 3,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_agree",
+   "text": "I agree.",
+   "speech": "I agree.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 78,
+   "tokens": [
+    "w.i",
+    "w.agree"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_disagree",
+   "text": "I disagree.",
+   "speech": "I disagree.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 75,
+   "tokens": [
+    "w.i",
+    "w.disagree"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.tell_me_more",
+   "text": "Tell me more.",
+   "speech": "Tell me more.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 72,
+   "tokens": [
+    "w.tell",
+    "w.me",
+    "w.more"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_talk",
+   "text": "I want to talk.",
+   "speech": "I want to talk.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 69,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.talk"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_have_a_question",
+   "text": "I have a question.",
+   "speech": "I have a question.",
+   "category": "cat.social",
+   "icon": "❓",
+   "priority": 66,
+   "tokens": [
+    "w.i",
+    "w.have",
+    "w.a",
+    "w.question"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.can_you_help_me",
+   "text": "Can you help me?",
+   "speech": "Can you help me?",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 63,
+   "tokens": [
+    "w.can_you",
+    "w.help",
+    "w.me"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.please_wait",
+   "text": "Please wait.",
+   "speech": "Please wait.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 59,
+   "tokens": [
+    "w.please",
+    "w.wait"
+   ],
+   "legacy_id": 4,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.yes",
+   "text": "Yes.",
+   "speech": "Yes.",
+   "category": "cat.social",
+   "icon": "✅",
+   "priority": 56,
+   "tokens": [
+    "w.yes"
+   ],
+   "legacy_id": 0,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.no",
+   "text": "No.",
+   "speech": "No.",
+   "category": "cat.social",
+   "icon": "❌",
+   "priority": 53,
+   "tokens": [
+    "w.no"
+   ],
+   "legacy_id": 1,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.maybe",
+   "text": "Maybe.",
+   "speech": "Maybe.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 50,
+   "tokens": [
+    "w.maybe"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_love_you",
+   "text": "I love you.",
+   "speech": "I love you.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 47,
+   "tokens": [
+    "w.i",
+    "w.love",
+    "w.you"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.see_you_later",
+   "text": "See you later.",
+   "speech": "See you later.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 44,
+   "tokens": [
+    "w.see",
+    "w.you",
+    "w.later"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.that_is_funny",
+   "text": "That is funny.",
+   "speech": "That is funny.",
+   "category": "cat.social",
+   "icon": "",
+   "priority": 40,
+   "tokens": [
+    "w.that",
+    "w.is",
+    "w.funny"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.what_is_that",
+   "text": "What is that?",
+   "speech": "What is that?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 100,
+   "tokens": [
+    "w.what",
+    "w.is",
+    "w.that"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.where_are_we_going",
+   "text": "Where are we going?",
+   "speech": "Where are we going?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 94,
+   "tokens": [
+    "w.where",
+    "w.are",
+    "w.we",
+    "w.going"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.when_is_lunch",
+   "text": "When is lunch?",
+   "speech": "When is lunch?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 87,
+   "tokens": [
+    "w.when",
+    "w.is",
+    "w.lunch"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.who_is_coming",
+   "text": "Who is coming?",
+   "speech": "Who is coming?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 80,
+   "tokens": [
+    "w.who",
+    "w.is",
+    "w.coming"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.why",
+   "text": "Why?",
+   "speech": "Why?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 74,
+   "tokens": [
+    "w.why"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.what_time_is_it",
+   "text": "What time is it?",
+   "speech": "What time is it?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 67,
+   "tokens": [
+    "w.what_time",
+    "w.is_it"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.can_we_go_outside",
+   "text": "Can we go outside?",
+   "speech": "Can we go outside?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 60,
+   "tokens": [
+    "w.can",
+    "w.we",
+    "w.go",
+    "w.outside"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.what_are_we_doing_today",
+   "text": "What are we doing today?",
+   "speech": "What are we doing today?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 54,
+   "tokens": [
+    "w.what",
+    "w.are",
+    "w.we",
+    "w.doing",
+    "w.today"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.how_was_your_day",
+   "text": "How was your day?",
+   "speech": "How was your day?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 47,
+   "tokens": [
+    "w.how",
+    "w.was",
+    "w.your",
+    "w.day"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.can_i_have_more_time",
+   "text": "Can I have more time?",
+   "speech": "Can I have more time?",
+   "category": "cat.questions",
+   "icon": "",
+   "priority": 40,
+   "tokens": [
+    "w.can",
+    "w.i",
+    "w.have",
+    "w.more",
+    "w.time"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_understand",
+   "text": "I understand.",
+   "speech": "I understand.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 100,
+   "tokens": [
+    "w.i",
+    "w.understand"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_dont_understand",
+   "text": "I don't understand.",
+   "speech": "I don't understand.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 95,
+   "tokens": [
+    "w.i",
+    "w.dont",
+    "w.understand"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.please_explain_again",
+   "text": "Please explain again.",
+   "speech": "Please explain again.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 90,
+   "tokens": [
+    "w.please",
+    "w.explain",
+    "w.again"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_have_an_idea",
+   "text": "I have an idea.",
+   "speech": "I have an idea.",
+   "category": "cat.learning",
+   "icon": "💡",
+   "priority": 84,
+   "tokens": [
+    "w.i",
+    "w.have",
+    "w.an",
+    "w.idea"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_learn",
+   "text": "I want to learn.",
+   "speech": "I want to learn.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 79,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.learn"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_know_the_answer",
+   "text": "I know the answer.",
+   "speech": "I know the answer.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 73,
+   "tokens": [
+    "w.i",
+    "w.know",
+    "w.the",
+    "w.answer"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_need_more_time",
+   "text": "I need more time.",
+   "speech": "I need more time.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 68,
+   "tokens": [
+    "w.i",
+    "w.need",
+    "w.more",
+    "w.time"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_ask_something",
+   "text": "I want to ask something.",
+   "speech": "I want to ask something.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 62,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.ask",
+    "w.something"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.please_slow_down",
+   "text": "Please slow down.",
+   "speech": "Please slow down.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 57,
+   "tokens": [
+    "w.please",
+    "w.slow",
+    "w.down"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.can_you_show_me",
+   "text": "Can you show me?",
+   "speech": "Can you show me?",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 51,
+   "tokens": [
+    "w.can_you",
+    "w.show",
+    "w.me"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_finished",
+   "text": "I finished.",
+   "speech": "I finished.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 46,
+   "tokens": [
+    "w.i",
+    "w.finished"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.that_is_interesting",
+   "text": "That is interesting.",
+   "speech": "That is interesting.",
+   "category": "cat.learning",
+   "icon": "",
+   "priority": 40,
+   "tokens": [
+    "w.that",
+    "w.is",
+    "w.interesting"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_listen_to_music",
+   "text": "I want to listen to music.",
+   "speech": "I want to listen to music.",
+   "category": "cat.interests",
+   "icon": "🎵",
+   "priority": 100,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.listen",
+    "w.to",
+    "w.music"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.can_we_read_a_book",
+   "text": "Can we read a book?",
+   "speech": "Can we read a book?",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 94,
+   "tokens": [
+    "w.can",
+    "w.we",
+    "w.read",
+    "w.a",
+    "w.book"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_watch_a_movie",
+   "text": "I want to watch a movie.",
+   "speech": "I want to watch a movie.",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 88,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.watch",
+    "w.a",
+    "w.movie"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_watch_sports",
+   "text": "I want to watch sports.",
+   "speech": "I want to watch sports.",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 82,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.watch",
+    "w.sports"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.lets_play_a_game",
+   "text": "Let's play a game.",
+   "speech": "Let's play a game.",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 76,
+   "tokens": [
+    "w.lets",
+    "w.play",
+    "w.a",
+    "w.game"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_like_technology",
+   "text": "I like technology.",
+   "speech": "I like technology.",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 70,
+   "tokens": [
+    "w.i",
+    "w.like",
+    "w.technology"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_go_outside",
+   "text": "I want to go outside.",
+   "speech": "I want to go outside.",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 64,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.go",
+    "w.outside"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_talk_to_my_friends",
+   "text": "I want to talk to my friends.",
+   "speech": "I want to talk to my friends.",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 58,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.talk",
+    "w.to",
+    "w.my",
+    "w.friends"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_call_my_family",
+   "text": "I want to call my family.",
+   "speech": "I want to call my family.",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 52,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.call",
+    "w.my",
+    "w.family"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_would_like_to_travel",
+   "text": "I would like to travel.",
+   "speech": "I would like to travel.",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 46,
+   "tokens": [
+    "w.i",
+    "w.would",
+    "w.like",
+    "w.to",
+    "w.travel"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.tell_me_about_your_day",
+   "text": "Tell me about your day.",
+   "speech": "Tell me about your day.",
+   "category": "cat.interests",
+   "icon": "",
+   "priority": 40,
+   "tokens": [
+    "w.tell",
+    "w.me",
+    "w.about",
+    "w.your",
+    "w.day"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_in_pain",
+   "text": "I am in pain.",
+   "speech": "I am in pain.",
+   "category": "cat.health",
+   "icon": "🤕",
+   "priority": 100,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.in",
+    "w.pain"
+   ],
+   "legacy_id": 13,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.my_head_hurts",
+   "text": "My head hurts.",
+   "speech": "My head hurts.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 97,
+   "tokens": [
+    "w.my",
+    "w.head",
+    "w.hurts"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.my_back_hurts",
+   "text": "My back hurts.",
+   "speech": "My back hurts.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 93,
+   "tokens": [
+    "w.my",
+    "w.back",
+    "w.hurts"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.my_stomach_hurts",
+   "text": "My stomach hurts.",
+   "speech": "My stomach hurts.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 89,
+   "tokens": [
+    "w.my",
+    "w.stomach",
+    "w.hurts"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.the_pain_is_mild",
+   "text": "The pain is mild.",
+   "speech": "The pain is mild.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 85,
+   "tokens": [
+    "w.the",
+    "w.pain",
+    "w.is",
+    "w.mild"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.the_pain_is_moderate",
+   "text": "The pain is moderate.",
+   "speech": "The pain is moderate.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 82,
+   "tokens": [
+    "w.the",
+    "w.pain",
+    "w.is",
+    "w.moderate"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.the_pain_is_severe",
+   "text": "The pain is severe.",
+   "speech": "The pain is severe.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 78,
+   "tokens": [
+    "w.the",
+    "w.pain",
+    "w.is",
+    "w.severe"
+   ],
+   "legacy_id": 14,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.the_pain_is_getting_worse",
+   "text": "The pain is getting worse.",
+   "speech": "The pain is getting worse.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 74,
+   "tokens": [
+    "w.the",
+    "w.pain",
+    "w.is",
+    "w.getting",
+    "w.worse"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_feel_dizzy",
+   "text": "I feel dizzy.",
+   "speech": "I feel dizzy.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 70,
+   "tokens": [
+    "w.i",
+    "w.feel",
+    "w.dizzy"
+   ],
+   "legacy_id": 17,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_feel_sick",
+   "text": "I feel sick.",
+   "speech": "I feel sick.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 67,
+   "tokens": [
+    "w.i",
+    "w.feel",
+    "w.sick"
+   ],
+   "legacy_id": 16,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_need_my_medicine",
+   "text": "I need my medicine.",
+   "speech": "I need my medicine.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 63,
+   "tokens": [
+    "w.i",
+    "w.need",
+    "w.my",
+    "w.medicine"
+   ],
+   "legacy_id": 12,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.please_call_the_doctor",
+   "text": "Please call the doctor.",
+   "speech": "Please call the doctor.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 59,
+   "tokens": [
+    "w.please",
+    "w.call",
+    "w.the",
+    "w.doctor"
+   ],
+   "legacy_id": 15,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.when_is_my_appointment",
+   "text": "When is my appointment?",
+   "speech": "When is my appointment?",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 55,
+   "tokens": [
+    "w.when",
+    "w.is",
+    "w.my",
+    "w.appointment"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_need_privacy_please",
+   "text": "I need privacy, please.",
+   "speech": "I need privacy, please.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 52,
+   "tokens": [
+    "w.i",
+    "w.need",
+    "w.privacy",
+    "w.please"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_want_to_rest_now",
+   "text": "I want to rest now.",
+   "speech": "I want to rest now.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 48,
+   "tokens": [
+    "w.i",
+    "w.want",
+    "w.to",
+    "w.rest",
+    "w.now"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.please_call_the_nurse",
+   "text": "Please call the nurse.",
+   "speech": "Please call the nurse.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 44,
+   "tokens": [
+    "w.please",
+    "w.call",
+    "w.the",
+    "w.nurse"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_am_itchy",
+   "text": "I am itchy.",
+   "speech": "I am itchy.",
+   "category": "cat.health",
+   "icon": "",
+   "priority": 40,
+   "tokens": [
+    "w.i",
+    "w.am",
+    "w.itchy"
+   ],
+   "legacy_id": null,
+   "urgent": false,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_need_help_now",
+   "text": "I need help now!",
+   "speech": "I need help now!",
+   "category": "cat.emergency",
+   "icon": "🚨",
+   "priority": 100,
+   "tokens": [
+    "w.i",
+    "w.need",
+    "w.help",
+    "w.now"
+   ],
+   "legacy_id": 18,
+   "urgent": true,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.help",
+   "text": "Help!",
+   "speech": "Help!",
+   "category": "cat.emergency",
+   "icon": "🆘",
+   "priority": 90,
+   "tokens": [
+    "w.help"
+   ],
+   "legacy_id": 19,
+   "urgent": true,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.please_call_my_family",
+   "text": "Please call my family.",
+   "speech": "Please call my family.",
+   "category": "cat.emergency",
+   "icon": "",
+   "priority": 80,
+   "tokens": [
+    "w.please",
+    "w.call",
+    "w.my",
+    "w.family"
+   ],
+   "legacy_id": 20,
+   "urgent": true,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_cannot_breathe",
+   "text": "I cannot breathe.",
+   "speech": "I cannot breathe.",
+   "category": "cat.emergency",
+   "icon": "",
+   "priority": 70,
+   "tokens": [
+    "w.i",
+    "w.cannot",
+    "w.breathe"
+   ],
+   "legacy_id": 21,
+   "urgent": true,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_have_chest_pain",
+   "text": "I have chest pain.",
+   "speech": "I have chest pain.",
+   "category": "cat.emergency",
+   "icon": "",
+   "priority": 60,
+   "tokens": [
+    "w.i",
+    "w.have",
+    "w.chest",
+    "w.pain"
+   ],
+   "legacy_id": 22,
+   "urgent": true,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.i_have_fallen",
+   "text": "I have fallen.",
+   "speech": "I have fallen.",
+   "category": "cat.emergency",
+   "icon": "",
+   "priority": 50,
+   "tokens": [
+    "w.i",
+    "w.have",
+    "w.fallen"
+   ],
+   "legacy_id": 23,
+   "urgent": true,
+   "user_defined": false,
+   "hidden": false
+  },
+  {
+   "id": "p.please_call_a_doctor_now",
+   "text": "Please call a doctor now.",
+   "speech": "Please call a doctor now.",
+   "category": "cat.emergency",
+   "icon": "",
+   "priority": 40,
+   "tokens": [
+    "w.please",
+    "w.call",
+    "w.a",
+    "w.doctor",
+    "w.now"
+   ],
+   "legacy_id": null,
+   "urgent": true,
+   "user_defined": false,
+   "hidden": false
+  }
+ ]
+}

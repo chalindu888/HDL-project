@@ -28,3 +28,13 @@ desktop.ini
 *~
 .vscode/
 .idea/
+
+# IntelliComm 2.0 runtime and build outputs
+/data/
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+sim/out/
+*.egg-info/

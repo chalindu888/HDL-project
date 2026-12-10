@@ -1,0 +1,6 @@
+# IntelliComm 2.0 backend runtime dependencies
+pyserial>=3.5
+websockets>=13.0      # uses the websockets.asyncio.server API
+pyttsx3>=2.90         # optional at runtime: without it the backend runs log-only speech
+# tests
+pytest>=7

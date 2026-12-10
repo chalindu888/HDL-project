@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "id": "sample",
+ "display_name": "Alex (sample profile)",
+ "consent": {
+  "store_history": true,
+  "learn_from_history": false
+ },
+ "settings": {
+  "scanning": {
+   "scan_period_ms": 30000,
+   "first_item_dwell_ms": 30000,
+   "max_loops": 3,
+   "accept_ms": 100,
+   "long_press_ms": 1000,
+   "very_long_press_ms": 3000,
+   "auto_advance": true
+  },
+  "selection": {
+   "confirm_before_speak": true,
+   "return_to_builder_after_word": true,
+   "show_suggestions": true
+  },
+  "voice": {
+   "enabled": true,
+   "rate": 160,
+   "volume": 1.0,
+   "voice_id": null
+  },
+  "visual": {
+   "theme": "dark-high-contrast",
+   "font_scale": 1.25,
+   "show_icons": true
+  },
+  "emergency": {
+   "hold_speaks": true
+  }
+ },
+ "category_order": [
+  "cat.needs",
+  "cat.feelings",
+  "cat.social",
+  "cat.questions",
+  "cat.learning",
+  "cat.interests",
+  "cat.health",
+  "cat.emergency"
+ ],
+ "word_group_order": [
+  "wg.pronouns",
+  "wg.verbs",
+  "wg.feelings",
+  "wg.describe",
+  "wg.little",
+  "wg.questions",
+  "wg.time",
+  "wg.people",
+  "wg.things",
+  "wg.places",
+  "wg.interests",
+  "wg.body",
+  "wg.health",
+  "wg.adverbs"
+ ],
+ "hidden_items": [],
+ "custom_categories": []
+}
