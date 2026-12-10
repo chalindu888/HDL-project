@@ -3,6 +3,15 @@
 A menu-driven communication aid in Verilog for the Digilent Nexys A7-100T
 (`xc7a100tcsg324-1`). No vendor IP is used.
 
+## Requirements
+
+| Tool | Used for |
+|------|----------|
+| [Icarus Verilog](https://steveicarus.github.io/iverilog/) (`iverilog`, `vvp`) | Local simulation |
+| [GTKWave](https://gtkwave.sourceforge.net/) | Viewing the `.vcd` waveform (optional) |
+| Xilinx Vivado | Synthesis, implementation, bitstream and programming |
+| Digilent Nexys A7-100T board + USB cable | Running on hardware |
+
 ## Folder guide
 
 | Path           | Contents |
@@ -21,6 +30,20 @@ A menu-driven communication aid in Verilog for the Digilent Nexys A7-100T
 | BTNL         | Back |
 | BTNR         | Emergency |
 | CPU RESET    | Reset |
+
+## Message list
+
+`msg_id = category * 6 + position`. The board currently shows only the numeric
+ID; the text is stored in `rtl/message_mem.v`.
+
+| Position | BASIC (0-5) | NEEDS (6-11) | HEALTH (12-17) | EMERGENCY (18-23) |
+|----------|-------------|--------------|----------------|-------------------|
+| 0        | 0 YES       | 6 WATER      | 12 MEDICINE    | 18 I NEED HELP    |
+| 1        | 1 NO        | 7 FOOD       | 13 PAIN        | 19 HELP           |
+| 2        | 2 THANK YOU | 8 TOILET     | 14 SEVERE PAIN | 20 CALL FAMILY    |
+| 3        | 3 PLEASE    | 9 REST       | 15 CALL DOCTOR | 21 CANNOT BREATHE |
+| 4        | 4 WAIT      | 10 TOO HOT   | 16 I FEEL SICK | 22 CHEST PAIN     |
+| 5        | 5 HELLO     | 11 TOO COLD  | 17 I FEEL DIZZY | 23 I HAVE FALLEN |
 
 ## Local simulation (Icarus Verilog)
 
